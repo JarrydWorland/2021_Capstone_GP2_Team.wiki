@@ -16,7 +16,7 @@ Responsibilities:
 Role(s): Programmer  
 Responsibilities:  
   
-Kieran Freame [102109190] - Level Designer, Narrative Designer  
+[Kieran Freame](https://github.com/102109190) [102109190] - Level Designer, Narrative Designer  
 Role(s): Narrative Designer, Level Designer  
 Responsibilities:  
   
