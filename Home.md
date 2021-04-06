@@ -8,3 +8,4 @@ Contents of this wiki:
 * [The Machinery](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery)
 * [The Brand Identity and Intended Audience](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience)
 * [The Schedule](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Schedule)
+* [Draft Level Design](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/Draft-Level-Design)
