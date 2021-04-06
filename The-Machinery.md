@@ -1,5 +1,5 @@
 # Core Mechanics
 
-## Enemy Types
+# Enemy Types
 
-## Item pickups
+# Item pickups
