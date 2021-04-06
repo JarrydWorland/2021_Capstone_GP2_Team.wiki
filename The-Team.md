@@ -21,7 +21,7 @@ Role(s): Narrative Designer, Level Designer
 Responsibilities:  
   
 [Lachlan McCaskill](https://github.com/LachlanMcCaskill) [101627963]  
-Role(s): Producer, Designer  
+Role(s): Producer, Game Designer  
 Responsibilities:  
   
 [Nathan Roberts](https://github.com/102113528) [102113528]  
