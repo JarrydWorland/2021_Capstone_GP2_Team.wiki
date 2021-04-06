@@ -28,6 +28,6 @@ Responsibilities:
 Role(s): Programmer  
 Responsibilities:
 
-Melanie Avent
-Role(s): Animator
+Melanie Avent  
+Role(s): Animator  
 Responsibilities:
