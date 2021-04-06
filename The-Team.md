@@ -26,4 +26,8 @@ Responsibilities:
   
 [Nathan Roberts](https://github.com/102113528) [102113528]  
 Role(s): Programmer  
-Responsibilities:  
+Responsibilities:
+
+Melanie Avent
+Role(s): Animator
+Responsibilities:
