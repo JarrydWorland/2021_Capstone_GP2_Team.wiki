@@ -5,6 +5,6 @@ Reheat is a top-down 2D rogue-like with twin-stick shooter controls. You play as
 Contents of this wiki:
 * [The Team](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Team)
 * [The Platform](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform)
-* The machinery
-* The brand identity and intended audience
-* The schedule
+* [The Machinery](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery)
+* [The Brand Identity and Intended Audience](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience)
+* [The Schedule](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Schedule)
