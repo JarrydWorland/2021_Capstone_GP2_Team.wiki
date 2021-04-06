@@ -9,7 +9,7 @@ Role(s): Programmer
 Responsibilities:  
   
 Chae-eun Gim [101990775]  
-Role(s): Lead Artist  
+Role(s): Artist  
 Responsibilities:  
 
 [Jaryd Worland](https://github.com/JarrydWorland) [101096903]  
