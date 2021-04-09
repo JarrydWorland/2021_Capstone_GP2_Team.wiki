@@ -12,7 +12,7 @@ Chae-eun Gim [101990775]
 Role(s): Artist  
 Responsibilities:  
 
-[Jaryd Worland](https://github.com/JarrydWorland) [101096903]  
+[Jarryd Worland](https://github.com/JarrydWorland) [101096903]  
 Role(s): Programmer  
 Responsibilities:  
   
