@@ -1,3 +1,5 @@
+# Core Gameplay Loop
+
 # Core Mechanics
 
 ## Movement
