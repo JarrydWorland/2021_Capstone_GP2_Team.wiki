@@ -22,7 +22,7 @@ Responsibilities:
   
 [Lachlan McCaskill](https://github.com/LachlanMcCaskill) [101627963]  
 Role(s): Producer, Game Designer  
-Responsibilities:  
+Responsibilities: Gantt Chart, Github Wiki, Group meetings
   
 [Nathan Roberts](https://github.com/102113528) [102113528]  
 Role(s): Programmer  
