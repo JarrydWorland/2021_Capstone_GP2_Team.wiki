@@ -6,15 +6,15 @@ Responsibilities:
   
 Basil Christofis [102099220]  
 Role(s): Programmer  
-Responsibilities:  
+Responsibilities: 
   
 Chae-eun Gim [101990775]  
-Role(s): Artist  
-Responsibilities:  
+Role(s): Lead Artist  
+Responsibilities: Concept Art
 
 [Jarryd Worland](https://github.com/JarrydWorland) [101096903]  
 Role(s): Programmer  
-Responsibilities:  
+Responsibilities:
   
 [Kieran Freame](https://github.com/102109190) [102109190] - Level Designer, Narrative Designer  
 Role(s): Narrative Designer, Level Designer  
@@ -30,4 +30,4 @@ Responsibilities:
 
 Melanie Avent  
 Role(s): Animator  
-Responsibilities:
+Responsibilities: Animation
