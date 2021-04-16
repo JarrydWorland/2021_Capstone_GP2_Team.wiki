@@ -32,6 +32,6 @@ Shoots out water jets that will stun Merlin's fragile electrics. Is a bit tankie
 
 ## Width Up
 
-## Speed Up
+## Cooling Fan (Speed Up)
 
 ## Health Up
