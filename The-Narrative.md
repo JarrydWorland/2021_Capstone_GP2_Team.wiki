@@ -13,3 +13,11 @@ A literal hot-head, Merlin can blast beams of radiation out of his face to defea
 A dictator ruling over Scrap City, the Scrap-Iron Tyrant, after years of replacing themselves with the broken parts of other appliances, has become less an appliance, and more of an unrecognizable amalgamation of scrap metal.
  
 Cruel and unwavering, the Tyrant has ruled for a long time, and they won’t be giving up the proverbial throne without a fight...
+
+# Locations
+## Scrap City
+TBD
+## Tyrant's Tower
+TBD
+## Resistance HQ
+TBD
