@@ -2,3 +2,12 @@
 Merlin, a defective microwave, is abandoned at a scrapyard. Falling into a hole in a pile of scrap, he discovers a hidden society occupied by other animate household appliances. 
 
 High above the scrapped citizens, a dictator runs the society with a scrap-iron grip, using the remains of older appliances to keep himself running. Recruited by a small group of resisting appliances, Merlin sets out to take down the tyrant.
+
+# Characters
+## Merlin the Microwave
+Upset about being left for scrap, our protagonist Merlin is otherwise a head-strong microwave that has a few screws loose both literally and figuratively. In need of motivation and a new destination, his role as a fighter for the resistance fits him well enough.
+
+A literal hot-head, Merlin can blast beams of radiation out of his face to defeat the Tyrant’s soldiers, though his ties with the resistance can offer other methods of combating his enemies.
+
+## Scrap-Iron Tyrant (Name TBC)
+TBD
