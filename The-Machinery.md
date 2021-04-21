@@ -27,6 +27,10 @@ A more heavy-duty enemy, fridges have a much greater health pool than other enem
 A support enemy built to either suck Merlin towards enemy attacks, or blow him into environmental hazards. Average Health
 ## Dishwasher
 Shoots out water jets that will stun Merlin's fragile electrics. Is a bit tankier than the Microwaves and Vacuums, but not as well built as a fridge.
+## Toaster
+Shoots toast.
+## Lamp
+Turret enemy that does not move.
 
 # Upgrades
 
