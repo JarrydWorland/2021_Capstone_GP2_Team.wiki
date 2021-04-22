@@ -1,1 +1,2 @@
 # Target Platform
+The primary platform we'll be targeting with Reheat is the PC. We want to target this platform because we believe the game will be best played with the keyboard and mouse control scheme and will be incredibly popular with the PC Gaming market. This is taken from the success of other rogue-like or rogue-lite independent games such as The Binding of Issac and Hades.
