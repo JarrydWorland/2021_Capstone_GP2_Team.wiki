@@ -49,5 +49,5 @@ Increases the player's maximum health.
 # Power-Ups
 Temporary boosts to Merlin's abilities
 
-#Items
+# Items
 Objects that can be bought Resistance-sympathetic shops, or will drop from defeated enemies
