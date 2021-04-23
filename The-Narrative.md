@@ -5,7 +5,7 @@ High above the scrapped citizens, a dictator runs the society with a scrap-iron 
 
 # Characters
 ## Merlin the Microwave
-Upset about being left for scrap, our protagonist Merlin is otherwise a head-strong microwave that has a few screws loose both literally and figuratively. In need of motivation and a new destination, his role as a fighter for the resistance fits him well enough.
+Upset about being left for scrap, our protagonist Merlin is otherwise an optimistic and persistent microwave that has a few screws loose both literally and figuratively. In need of motivation and a new destination, his role as a fighter for the resistance fits him well enough.
 
 A literal hot-head, Merlin can blast beams of radiation out of his face to defeat the Tyrant’s soldiers, though his ties with the resistance can offer other methods of combating his enemies.
 
