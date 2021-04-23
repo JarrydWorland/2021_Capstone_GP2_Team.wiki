@@ -28,9 +28,9 @@ A support enemy built to either suck Merlin towards enemy attacks, or blow him i
 ## Dishwasher
 Shoots out water jets that will stun Merlin's fragile electrics. Is a bit tankier than the Microwaves and Vacuums, but not as well built as a fridge.
 ## Toaster
-Shoots toast.
+Shoots burnt toast that shatters on impact, dealing splash damage.
 ## Lamp
-Turret enemy that does not move.
+Turret enemy that does not move and shoots out lightbulbs. Broken bulbs leave glass on the ground that damages Merlin when moved over.
 
 # Upgrades
 
