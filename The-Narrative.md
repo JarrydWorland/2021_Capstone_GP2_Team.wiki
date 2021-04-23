@@ -9,7 +9,7 @@ Upset about being left for scrap, our protagonist Merlin is otherwise a head-str
 
 A literal hot-head, Merlin can blast beams of radiation out of his face to defeat the Tyrant’s soldiers, though his ties with the resistance can offer other methods of combating his enemies.
 
-## Scrap-Iron Tyrant (Name TBC)
+## Scrap-Iron Tyrant (Name TBD)
 A dictator ruling over Scrap City, the Scrap-Iron Tyrant, after years of replacing themselves with the broken parts of other appliances, has become less an appliance, and more of an unrecognizable amalgamation of scrap metal.
  
 Cruel and unwavering, the Tyrant has ruled for a long time, and they won’t be giving up the proverbial throne without a fight...
