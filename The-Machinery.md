@@ -46,5 +46,8 @@ Increases the speed of the main character.
 ## Health Up
 Increases the player's maximum health.
 
-# Pick-Ups
-TBD
+# Power-Ups
+Temporary boosts to Merlin's abilities
+
+#Items
+Objects that can be bought Resistance-sympathetic shops, or will drop from defeated enemies
