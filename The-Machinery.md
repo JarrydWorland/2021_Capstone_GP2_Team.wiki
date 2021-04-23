@@ -45,3 +45,6 @@ Increases the speed of the main character.
 
 ## Health Up
 Increases the player's maximum health.
+
+# Pick-Ups
+TBD
