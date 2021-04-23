@@ -50,4 +50,4 @@ Increases the player's maximum health.
 Temporary boosts to Merlin's abilities
 
 # Items
-Objects that can be bought Resistance-sympathetic shops, or will drop from defeated enemies
+Objects that can be bought from Resistance-sympathetic shops, or will drop from defeated enemies
