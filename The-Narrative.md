@@ -16,8 +16,8 @@ Cruel and unwavering, the Tyrant has ruled for a long time, and they won’t be 
 
 # Locations
 ## Scrap City
-TBD
+The city being ruled by the Scrap-Iron Tyrant. The streets are mostly empty, but if you look hard enough, one can find citizens who are sympathetic to the Resistance and its cause.
 ## Tyrant's Tower
-TBD
+Home of the Scrap-Iron Tyrant. Heavily guarded, this is where Merlin’s final confrontation will take place...if he can even make it there.
 ## Resistance HQ
-TBD
+The name speaks for itself, the headquarters of the Resistance is hidden by the facade of a storefront.
