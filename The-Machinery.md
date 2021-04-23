@@ -32,6 +32,9 @@ Shoots burnt toast that shatters on impact, dealing splash damage.
 ## Lamp
 Turret enemy that does not move and shoots out lightbulbs. Broken bulbs leave glass on the ground that damages Merlin when moved over.
 
+#UI
+##Mini-Map
+
 # Upgrades
 
 ## Range Up
