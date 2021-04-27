@@ -21,3 +21,5 @@ The city being ruled by the Scrap-Iron Tyrant. The streets are mostly empty with
 Home of the Scrap-Iron Tyrant. Heavily guarded, this is where Merlin’s final confrontation will take place...if he can even make it there.
 ## Resistance HQ
 The name speaks for itself, the headquarters of the Resistance is hidden by the facade of a storefront.
+
+[**<< Previous Page - The Mechanics**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Mechanics) <<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>> [**Next Page - The Platform >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform)
