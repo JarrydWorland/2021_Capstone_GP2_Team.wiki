@@ -1,38 +1,38 @@
 Our team consists of:  
   
-**Andrew Giannakis [102107466]  **
+**Andrew Giannakis [102107466]**  
 Role(s): Programmer  
 Responsibilities:  
   
-**Basil Christofis [102099220] ** 
+**Basil Christofis [102099220]** 
 Role(s): Programmer  
 Responsibilities: 
   
-**Chae-eun Gim [101990775]  **
+**Chae-eun Gim [101990775]**  
 Role(s): Lead Artist  
 Responsibilities: Concept Art
 
-**[Jarryd Worland](https://github.com/JarrydWorland) [101096903]  **
+**[Jarryd Worland](https://github.com/JarrydWorland) [101096903]**  
 Role(s): Producer, Programmer  
 Responsibilities:
   
-**[Kieran Freame](https://github.com/102109190) [102109190] **
+**[Kieran Freame](https://github.com/102109190) [102109190] **  
 Role(s): Narrative Designer, Level Designer  
 Responsibilities:  
   
-**[Lachlan McCaskill](https://github.com/LachlanMcCaskill) [101627963]  **
+**[Lachlan McCaskill](https://github.com/LachlanMcCaskill) [101627963]**  
 Role(s): Creative Director, Game Designer  
 Responsibilities: Gantt Chart, Github Wiki, Group meetings
   
-**[Nathan Roberts](https://github.com/102113528) [102113528]  **
+**[Nathan Roberts](https://github.com/102113528) [102113528]**  
 Role(s): Programmer  
 Responsibilities:
 
-**Melanie Avent (External - RMIT) **
+**Melanie Avent (External - RMIT)**  
 Role(s): Animator  
 Responsibilities: Animation
 
-**Joshua (External - Melbourne Polytechnic) ** 
+**Joshua (External - Melbourne Polytechnic)**  
 Roles(s): Composer  
 Responsibilities: Music Composition, Sound Effect Composition  
 
