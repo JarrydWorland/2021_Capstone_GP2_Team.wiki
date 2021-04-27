@@ -5,6 +5,7 @@
 ### Pre-Alpha Build
 
 **Feature Lock: N/A**
+
 **Dev Lock: 11/05/2021**
 
 This is the preliminary build for Reheat. This is a pre-alpha to be shown to members of Behind the Game, assessing game interest and understanding how players interact with the game.
@@ -25,6 +26,7 @@ The team should aim to have basic features designed and implemented. Quality of 
 ### Alpha Build
 
 **Feature Lock: 25/05/2021**
+
 **Dev Lock: 1/06/2021**
 
 This is an Alpha Build of the game, to be submitted for assessment at the end of the Semester.
@@ -46,6 +48,7 @@ It's designed to be a feature heavy build, demonstrating the core gameplay and a
 ### Post-Alpha Build
 
 **Feature Lock: 20/07/2021**
+
 **Dev Lock: 27/07/2021**
 
 The Post-Alpha Build is designed for the potential to be showcased during Swinburne's Open Day, if Swinburne returns to the in-person formula for Open Days.
@@ -63,21 +66,25 @@ The Post-Alpha takes on feature development completed over the break, including 
 ### PAX Build
 
 **Feature Lock: 28/09/2021**
+
 **Dev Lock: 5/10/2021**
 
 This penultimate build is developed specifically for PAX. The user interactions allow for this version to be completely in the control of the player. This adds onto the previous build and is largely quality of life and juicing potential
 
 **Feature Development**
+
 **To be Added: Pre-Semester 2**
 
 ### Full Release Build
 
 **Feature Lock: 27/10/2021**
+
 **Dev Lock: 4/11/2021**
 
 This final version of the game will be the submitted Build for evaluation. This will be a different experience compared to PAX, as this is designed to work in a home environment, with a less 'on-the-rails' experience. 
 
 **Feature Development**
+
 **To be Added: Pre-Semester 2**
 
 
