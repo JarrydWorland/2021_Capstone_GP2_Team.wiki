@@ -1,6 +1,6 @@
 # Project Timeline
 
-![Image for Schedule](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/main/Non_Unity_Files/Scheduling.png)
+![Image for Schedule](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/Non_Unity_Files/Scheduling.png)
 
 ### Pre-Alpha Build
 
