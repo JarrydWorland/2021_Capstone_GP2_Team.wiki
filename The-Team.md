@@ -16,7 +16,7 @@ Responsibilities: Concept Art
 Role(s): Producer, Programmer  
 Responsibilities:
   
-**[Kieran Freame](https://github.com/102109190) [102109190] **  
+**[Kieran Freame](https://github.com/102109190) [102109190]**  
 Role(s): Narrative Designer, Level Designer  
 Responsibilities:  
   
