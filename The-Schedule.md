@@ -13,4 +13,4 @@ PAX Build
 Full Release Build
 
 
-[**<< Previous Page - The Platform**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform) |||||||||||||||||||||||||||||||||||||||||||| [**Next Page - The Team >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Team)
+[**<< Previous Page - The Platform**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform) <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>[**Next Page - The Team >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Team)
