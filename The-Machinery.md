@@ -74,4 +74,4 @@ Temporary boosts to Merlin's abilities
 # Items
 Objects that can be bought from Resistance-sympathetic shops, or will drop from defeated enemies
 
-[**<< Previous Page - The Brand Identity and Intended Audience**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience) <<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>> [**Next Page - The Narrative >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Narrative)
+[**<< Previous Page - The Brand Identity and Intended Audience**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience) <<<<<<<<<<<<>>>>>>>>>>>> [**Next Page - The Narrative >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Narrative)
