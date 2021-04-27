@@ -32,8 +32,8 @@ Melanie Avent
 Role(s): Animator  
 Responsibilities: Animation
 
-Joshua (Melbourne Polytechnic)
-Roles(s): Composer
-Responsibilities: Music Composition, Sound Effect Composition
+Joshua (Melbourne Polytechnic)  
+Roles(s): Composer  
+Responsibilities: Music Composition, Sound Effect Composition  
 
 [**<< Previous Page - The Schedule**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Schedule) <<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>> [**Return to Home Page >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/Home)
