@@ -1,7 +1,15 @@
 # Core Mechanics
 
 ## Movement
-In Reheat, the main character is capable of moving and shooting at the same time around obstacle filled 2D environments.
+In order to have a scalable and extensible movement system, we opted to use Unity's recent reimplementation of their input system. This system allows for the easy addition of new input devices through a graphical interface that allows for the mapping of inputs from controllers, keyboard, mice, etc. to pre-defined movements such as up, down, hatswitch, etc. (as seen below).
+
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/unity-new-input-system-editor.png)
+
+To receive / parse these inputs, we opted to use the "invoke unity events" method which allows us to explicity state which method each event will invoke (as seen below).
+
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/unity-new-input-system-component.png)
+
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/unity-new-input-system-event.png)
 
 ## Shooting
 Reheat uses the same controls as twin-stick shooters. The left stick controls movement and the right stick controls a continuous beam of microwave radiation. You point it at your enemies to damage them over time. Throughout the game you can collect various items that increase the range, damage and width of your beam.
