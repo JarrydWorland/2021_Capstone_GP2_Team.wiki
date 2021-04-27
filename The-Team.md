@@ -13,7 +13,7 @@ Role(s): Lead Artist
 Responsibilities: Concept Art
 
 [Jarryd Worland](https://github.com/JarrydWorland) [101096903]  
-Role(s): Programmer  
+Role(s): Producer, Programmer  
 Responsibilities:
   
 [Kieran Freame](https://github.com/102109190) [102109190] - Level Designer, Narrative Designer  
@@ -21,7 +21,7 @@ Role(s): Narrative Designer, Level Designer
 Responsibilities:  
   
 [Lachlan McCaskill](https://github.com/LachlanMcCaskill) [101627963]  
-Role(s): Producer, Game Designer  
+Role(s): Creative Director, Game Designer  
 Responsibilities: Gantt Chart, Github Wiki, Group meetings
   
 [Nathan Roberts](https://github.com/102113528) [102113528]  
@@ -31,3 +31,9 @@ Responsibilities:
 Melanie Avent  
 Role(s): Animator  
 Responsibilities: Animation
+
+Joshua (Melbourne Polytechnic)
+Roles(s): Composer
+Responsibilities: Music Composition, Sound Effect Composition
+
+[**<< Previous Page - The Schedule**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Schedule) <<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>> [**Return to Home Page >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/Home)
