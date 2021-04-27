@@ -13,4 +13,6 @@
 [**The Schedule**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/The-Schedule) / 
 [**The Team**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/The-Team)
 
+<a href="https://trello.com/b/XQH1f8oP/games-interactivity-capstone">Quick Link to Project Trello Board</a> 
+
 </div>
