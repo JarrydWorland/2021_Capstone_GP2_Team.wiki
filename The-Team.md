@@ -4,15 +4,15 @@ The Reheat team consists of:
 * 3 Game Designers
 * 2 Externals 
   
-**Andrew Giannakis [102107466]**  
+**[Andrew Giannakis](https://github.com/102107466) [102107466]**  
 Role(s): Programmer  
 Responsibilities:  
   
-**Basil Christofis [102099220]** 
+**[Basil Christofis](https://github.com/BasilChristofis) [102099220]** 
 Role(s): Programmer  
 Responsibilities: 
   
-**Chae-eun Gim [101990775]**  
+**[Chae-eun Gim](https://github.com/CaraGim) [101990775]**  
 Role(s): Lead Artist  
 Responsibilities: Concept Art
 
