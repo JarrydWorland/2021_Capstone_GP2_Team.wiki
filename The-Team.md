@@ -1,4 +1,8 @@
-Our team consists of:  
+The Reheat team consists of: 
+
+* 4 Software Developers
+* 3 Game Designers
+* 2 Externals 
   
 **Andrew Giannakis [102107466]**  
 Role(s): Programmer  
