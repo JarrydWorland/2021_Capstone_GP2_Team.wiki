@@ -9,4 +9,4 @@ The simplest way to describe family friendly is - no blood and gore and a settin
 To us family friendly does not mean an absence of all violence. In our case there is violence, but not on organic creatures, only mechanical appliances.
 # Concepts and Emotions
 
-[**<< Previous Page - Draft Level Design**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/Draft-Level-Design) <<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>> [**Next Page - The Machinery >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery)
+[**<< Previous Page - Draft Level Design**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/Draft-Level-Design) <<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>> [**Next Page - The Machinery >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery)
