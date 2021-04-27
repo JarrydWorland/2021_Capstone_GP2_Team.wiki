@@ -23,6 +23,9 @@ The team should aim to have basic features designed and implemented. Quality of 
 * Minimap
 * Character Animation
 
+
+***
+
 ### Alpha Build
 
 **Feature Lock: 25/05/2021**
@@ -45,6 +48,9 @@ It's designed to be a feature heavy build, demonstrating the core gameplay and a
 * Menu System (Pause Menu)
 * Combo System
 
+
+***
+
 ### Post-Alpha Build
 
 **Feature Lock: 20/07/2021**
@@ -63,6 +69,9 @@ The Post-Alpha takes on feature development completed over the break, including 
 * Semester 1 Backlog
 **More Features to be Added: Semester 1 Week 12**
 
+
+***
+
 ### PAX Build
 
 **Feature Lock: 28/09/2021**
@@ -74,6 +83,9 @@ This penultimate build is developed specifically for PAX. The user interactions 
 **Feature Development**
 
 **To be Added: Pre-Semester 2**
+
+
+***
 
 ### Full Release Build
 
@@ -87,5 +99,7 @@ This final version of the game will be the submitted Build for evaluation. This 
 
 **To be Added: Pre-Semester 2**
 
+
+***
 
 [**<< Previous Page - The Platform**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform) <<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>> [**Next Page - The Team >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Team)
