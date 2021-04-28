@@ -6,11 +6,11 @@ The Reheat team consists of:
   
 **[Andrew Giannakis](https://github.com/102107466) [102107466]**  
 Role(s): Programmer  
-Responsibilities:  
+Responsibilities: Animation Implementation
   
 **[Basil Christofis](https://github.com/BasilChristofis) [102099220]** 
 Role(s): Programmer  
-Responsibilities: 
+Responsibilities: Movement, Powerups
   
 **[Chae-eun Gim](https://github.com/CaraGim) [101990775]**  
 Role(s): Lead Artist  
@@ -18,11 +18,11 @@ Responsibilities: Concept Art
 
 **[Jarryd Worland](https://github.com/JarrydWorland) [101096903]**  
 Role(s): Producer, Programmer  
-Responsibilities:
+Responsibilities: Scheduling
   
 **[Kieran Freame](https://github.com/102109190) [102109190]**  
 Role(s): Narrative Designer, Level Designer  
-Responsibilities:  
+Responsibilities: Level Designs, Narrative
   
 **[Lachlan McCaskill](https://github.com/LachlanMcCaskill) [101627963]**  
 Role(s): Creative Director, Game Designer  
@@ -30,7 +30,7 @@ Responsibilities: Gantt Chart, Github Wiki, Group meetings
   
 **[Nathan Roberts](https://github.com/102113528) [102113528]**  
 Role(s): Programmer  
-Responsibilities:
+Responsibilities: Git Repository, Webhooks
 
 **Melanie Avent (External - RMIT)**  
 Role(s): Animator  
