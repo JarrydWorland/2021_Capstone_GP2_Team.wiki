@@ -10,7 +10,7 @@ Responsibilities: Animation Implementation
   
 **[Basil Christofis](https://github.com/BasilChristofis) [102099220]** 
 Role(s): Programmer  
-Responsibilities: Movement, Powerups
+Responsibilities: Movement, Environmental Hazards
   
 **[Chae-eun Gim](https://github.com/CaraGim) [101990775]**  
 Role(s): Lead Artist  
