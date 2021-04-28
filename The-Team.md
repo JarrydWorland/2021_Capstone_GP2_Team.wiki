@@ -26,7 +26,7 @@ Responsibilities: Level Designs, Narrative
   
 **[Lachlan McCaskill](https://github.com/LachlanMcCaskill) [101627963]**  
 Role(s): Creative Director, Game Designer  
-Responsibilities: Gantt Chart, Github Wiki, Group meetings
+Responsibilities: Creative Direction, Mechanics
   
 **[Nathan Roberts](https://github.com/102113528) [102113528]**  
 Role(s): Programmer  
