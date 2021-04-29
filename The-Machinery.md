@@ -64,6 +64,7 @@ Turret enemy that does not move and shoots out lightbulbs. Broken bulbs leave gl
 ##Mini-Map
 
 # Upgrades
+Upgrades that can be bought from Resistance-sympathetic shops, or will drop from defeated enemies
 
 ## Range Up
 Increases the range of the player's basic beam weapon.
@@ -78,9 +79,6 @@ Increases the speed of the main character.
 Increases the player's maximum health.
 
 # Power-Ups
-Temporary boosts to Merlin's abilities
-
-# Items
-Objects that can be bought from Resistance-sympathetic shops, or will drop from defeated enemies
+Temporary boosts to Merlin's abilities, these will be alternative consumables and upgrades that only last a few rooms. 
 
 [**<< Previous Page - The Brand Identity and Intended Audience**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience) <<<<<<<<<>>>>>>>>> [**Next Page - The Narrative >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Narrative)
