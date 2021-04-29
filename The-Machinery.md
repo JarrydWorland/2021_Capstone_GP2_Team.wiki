@@ -60,8 +60,9 @@ Shoots burnt toast that shatters on impact, dealing splash damage.
 ## Lamp
 Turret enemy that does not move and shoots out lightbulbs. Broken bulbs leave glass on the ground that damages Merlin when moved over.
 
-#UI
-##Mini-Map
+# UI
+## Mini-Map
+On the top, right corner of the screen a mini-map will be displayed that shows where the player is in the level.
 
 # Upgrades
 Upgrades that can be bought from Resistance-sympathetic shops, or will drop from defeated enemies
