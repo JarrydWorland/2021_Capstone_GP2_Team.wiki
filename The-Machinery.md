@@ -43,6 +43,7 @@ Reheat features a simple combo system to incentivize not getting hit. As the pla
 Upon completion of a level (one series of connected rooms) the player will be presented with a button that activated a timer. Upon pressing, all the items and enemies will respawn and the player will be given 1-2 minutes to quickly rush through the level. Getting to the exit should be easy, but the additional time can be used to acquire additional upgrades if enemies can be defeated quick enough.
 
 # Core Gameplay Loop
+![gameplay loop](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/Gameplay%20Loop%20Flowchart.png)
 
 # Enemy Types
 
