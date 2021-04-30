@@ -19,6 +19,7 @@ Cruel and unwavering, the Tyrant has ruled for a long time, and they won’t be 
 
 The city being ruled by the Scrap-Iron Tyrant. The streets are mostly empty with the exception of the Tyrant's cronies, but if you look hard enough, one can find citizens who are sympathetic to the Resistance and its cause.
 
+### Streets
 The buildings surrounding the 'rooms' appear to be put together from different pieces of scrap metal in a haphazard, patchwork style. They look rusted, decaying and falling apart. Occasionally, the symbol of the Resistance can be seen etched into the walls.
  
 The street floor consists mostly of dirt, with small metal scraps scattered around that have fallen from the surrounding buildings.
