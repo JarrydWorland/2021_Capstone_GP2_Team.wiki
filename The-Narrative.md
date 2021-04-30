@@ -16,10 +16,22 @@ Cruel and unwavering, the Tyrant has ruled for a long time, and they won’t be 
 
 # Locations
 ## Scrap City
+
 The city being ruled by the Scrap-Iron Tyrant. The streets are mostly empty with the exception of the Tyrant's cronies, but if you look hard enough, one can find citizens who are sympathetic to the Resistance and its cause.
+
+The buildings are stitched together from errant pieces of different types of scrap metal with no textural consistency. They look rusted, decaying and falling apart. Occasionally, the symbol of the Resistance can be seen etched into the walls.
+ 
+The street floor consists mostly of dirt, with small metal scraps scattered around that have fallen from the surrounding buildings.
+
 ## Tyrant's Tower
+
 Home of the Scrap-Iron Tyrant. Heavily guarded, this is where Merlin’s final confrontation will take place...if he can even make it there.
+
+The walls of the tower are more aesthetically cohesive than the streets of Scrap City. They're made from a consistent type of metal and in relatively good condition (by the standards of a scrapyard, at least).
+
+The floor of the tower is an alternating pattern of metal sheets, meant to resemble ceramic tiles. Small screws and bolts are littered around, having fallen from the Tyrant's deformed body as he moved through the halls of the tower.
+
 ## Resistance HQ
-The name speaks for itself, the headquarters of the Resistance is hidden by the facade of a storefront.
+The name speaks for itself, the headquarters of the Resistance is hidden by the façade of a storefront.
 
 [**<< Previous Page - The Machinery**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery) <<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>> [**Next Page - The Platform >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform)
