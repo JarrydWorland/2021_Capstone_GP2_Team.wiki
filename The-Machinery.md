@@ -79,7 +79,7 @@ Increases the speed of the main character.
 ## Health Up
 Increases the player's maximum health.
 
-# Power-Ups
-Temporary boosts to Merlin's abilities, these will be alternative consumables and upgrades that only last a few rooms. 
+# Evironmental Hazards
+Temporary effects to Merlin's abilities, these will be renewable consumables that last an area, and combine their effects with upgrades. 
 
 [**<< Previous Page - The Brand Identity and Intended Audience**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience) <<<<<<<<<>>>>>>>>> [**Next Page - The Narrative >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Narrative)
