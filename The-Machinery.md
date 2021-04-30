@@ -92,7 +92,7 @@ Kills Entities.
 Damages entities if they walk across, Slows Entities.
 
 ## Acid Spill
-Damages Entities if they walk across this, grants poison(pokemon old) status.
+Damages Entities if they walk across this, slows Entities, causes damage after entities off the acid spill like the poison(old) status from Pokemon.
 
 ## Flame Throwers
 Causes Damage to Entities, gives Melts status.
@@ -102,5 +102,8 @@ Damages Entities, may give Items, has short intervals.
 
 ## Crusher
 Instant kill for player, long intervals.
+
+## Oil Spill
+Increases Speed of Entities, 
 
 [**<< Previous Page - The Brand Identity and Intended Audience**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience) <<<<<<<<<>>>>>>>>> [**Next Page - The Narrative >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Narrative)
