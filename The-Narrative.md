@@ -31,7 +31,4 @@ The walls of the tower are more aesthetically cohesive than the streets of Scrap
 
 The floor of the tower is an alternating pattern of metal sheets, meant to resemble ceramic tiles. Small screws and bolts are littered around, having fallen from the Tyrant's deformed body as he moved through the halls of the tower.
 
-## Resistance HQ
-The name speaks for itself, the headquarters of the Resistance is hidden by the façade of a storefront.
-
 [**<< Previous Page - The Machinery**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery) <<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>> [**Next Page - The Platform >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform)
