@@ -24,7 +24,7 @@ The buildings surrounding the 'rooms' appear to be put together from different p
  
 The street floor consists mostly of dirt, with small metal scraps scattered around that have fallen from the surrounding buildings.
 
-###Buildings
+### Buildings
 
 The inner walls 'match' the walls in the streets in terms of looking put together haphazardly.
 
