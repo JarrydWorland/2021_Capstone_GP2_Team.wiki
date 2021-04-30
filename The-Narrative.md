@@ -42,6 +42,8 @@ The walls of the tower are more aesthetically cohesive than the streets of Scrap
 
 The floor of the tower is an alternating pattern of metal sheets, meant to resemble ceramic tiles. Small screws and bolts are littered around, having fallen from the Tyrant's deformed body as they moved through the halls of the tower.
 
+### Lighting
+
 Lighting will come from lightbulbs hanging from the walls. (Possibly attached to broken lamps?)
 
 [**<< Previous Page - The Machinery**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery) <<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>> [**Next Page - The Platform >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform)
