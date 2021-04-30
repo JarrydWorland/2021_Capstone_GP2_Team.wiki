@@ -48,7 +48,7 @@ Upon completion of a level (one series of connected rooms) the player will be pr
 # Enemy Types
 
 ## Microwave
-The evil counterpart to our protagonist Merlin. Shoots a beam of radiation out of their face and has a average amount of health
+The evil counterpart to our protagonist Merlin. Shoots a continuous beam of radiation out of their face and has a average amount of health
 ## Fridge
 A more heavy-duty enemy, fridges have a much greater health pool than other enemies. They also fire cooling jets for ice that can slow down Merlin.
 ## Vacuum
