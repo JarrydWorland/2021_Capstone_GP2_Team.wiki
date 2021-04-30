@@ -7,7 +7,7 @@ High above the scrapped citizens, a dictator runs the society with a scrap-iron 
 ## Merlin the Microwave
 Upset about being left for scrap, our protagonist Merlin is otherwise an optimistic and persistent microwave that has a few screws loose both literally and figuratively. In need of motivation and a new destination, his role as a fighter for the resistance fits him well enough.
 
-A literal hot-head, Merlin can blast beams of radiation out of his face to defeat the Tyrant’s soldiers, though his ties with the resistance can offer other methods of combating his enemies.
+A literal hot-head, Merlin can blast a continuous beam of radiation out of his face to defeat the Tyrant’s soldiers, though his ties with the resistance may offer alternative methods of combating his enemies.
 
 ## Scrap-Iron Tyrant (Name TBD)
 A dictator ruling over Scrap City, the Scrap-Iron Tyrant, after years of replacing themselves with the broken parts of other appliances, has become less an appliance, and more of an unrecognizable amalgamation of scrap metal.
