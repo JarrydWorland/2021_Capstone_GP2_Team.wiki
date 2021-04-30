@@ -24,6 +24,12 @@ The buildings surrounding the 'rooms' appear to be put together from different p
  
 The street floor consists mostly of dirt, with small metal scraps scattered around that have fallen from the surrounding buildings.
 
+###Buildings
+
+The inner walls 'match' the walls in the streets in terms of looking put together haphazardly.
+
+The floors are a mix of metal sheets and dirt.
+
 ## Tyrant's Tower
 
 Home of the Scrap-Iron Tyrant. Heavily guarded, this is where Merlin’s final confrontation will take place...if he can even make it there.
