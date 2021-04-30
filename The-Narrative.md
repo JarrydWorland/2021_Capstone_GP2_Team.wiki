@@ -30,12 +30,18 @@ The inner walls 'match' the walls in the streets in terms of looking put togethe
 
 The floors are a random mess of metal sheets and exposed dirt.
 
+### Lighting
+The rooms will be lit up by the sun, coming through holes leading to the outside world.
+Buildings will have holes in the ceiling for light to come through
+
 ## Tyrant's Tower
 
 Home of the Scrap-Iron Tyrant. Heavily guarded, this is where Merlin’s final confrontation will take place...if he can even make it there.
 
 The walls of the tower are more aesthetically cohesive than the streets of Scrap City. They're made from a consistent type of metal and in relatively good condition (by the standards of a scrapyard, at least).
 
-The floor of the tower is an alternating pattern of metal sheets, meant to resemble ceramic tiles. Small screws and bolts are littered around, having fallen from the Tyrant's deformed body as he moved through the halls of the tower.
+The floor of the tower is an alternating pattern of metal sheets, meant to resemble ceramic tiles. Small screws and bolts are littered around, having fallen from the Tyrant's deformed body as they moved through the halls of the tower.
+
+Lighting will come from lightbulbs hanging from the walls. (Possibly attached to broken lamps?)
 
 [**<< Previous Page - The Machinery**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery) <<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>> [**Next Page - The Platform >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform)
