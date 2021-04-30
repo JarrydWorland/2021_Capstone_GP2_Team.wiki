@@ -28,7 +28,7 @@ The street floor consists mostly of dirt, with small metal scraps scattered arou
 
 The inner walls 'match' the walls in the streets in terms of looking put together haphazardly.
 
-The floors are a mix of metal sheets and dirt.
+The floors are a random mess of metal sheets and exposed dirt.
 
 ## Tyrant's Tower
 
