@@ -89,7 +89,7 @@ Moves entities in certain directions.
 Kills Entities.
 
 ## Nails
-Damages entities if they walk across, Slows Entities.
+Damages entities if they walk across, Slows Entities while on the nails.
 
 ## Acid Spill
 Damages Entities if they walk across this, slows Entities, causes damage after entities off the acid spill like the poison(old) status from Pokemon.
