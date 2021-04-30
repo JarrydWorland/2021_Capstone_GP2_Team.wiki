@@ -79,7 +79,28 @@ Increases the speed of the main character.
 ## Health Up
 Increases the player's maximum health.
 
-# Evironmental Hazards
-Temporary effects to Merlin's abilities, these will be renewable consumables that last an area, and combine their effects with upgrades. 
+# Environmental Hazards
+Temporary effects for Characters, both damaging and not, these will be renewable consumables that last an area, and combine their effects with upgrades. 
+
+## Conveyor Belt
+Moves entities in certain directions.
+
+## Incinerator
+Kills Entities.
+
+## Nails
+Damages entities if they walk across, Slows Entities.
+
+## Acid Spill
+Damages Entities if they walk across this, grants poison(pokemon old) status.
+
+## Flame Throwers
+Causes Damage to Entities, gives Melts status.
+
+## Scrap Drop Point
+Damages Entities, may give Items, has short intervals.
+
+## Crusher
+Instant kill for player, long intervals.
 
 [**<< Previous Page - The Brand Identity and Intended Audience**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Brand-Identity-and-Intended-Audience) <<<<<<<<<>>>>>>>>> [**Next Page - The Narrative >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Narrative)
