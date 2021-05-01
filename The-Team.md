@@ -6,7 +6,7 @@ The Reheat team consists of:
   
 **[Andrew Giannakis](https://github.com/102107466) [102107466]**  
 Role(s): Programmer  
-Responsibilities: Animation Implementation
+Responsibilities: Level Generation, Animation Implementation
   
 **[Basil Christofis](https://github.com/BasilChristofis) [102099220]** 
 Role(s): Programmer  
