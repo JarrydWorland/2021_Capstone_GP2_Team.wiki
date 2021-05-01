@@ -1,5 +1,8 @@
 # Target Demographic
 The target demographic for Reheat is a family-friendly audience, primarily focused on younger players, in a similar vein to a pixar/disney animated movie. We want the game to be focused around younger players who haven't played roguelikes before, but we also don't want to alienate other players who've played roguelikes before. In this sense, each component of our game tries to capture one kind of demographic and those that enjoy all components of our game will be those that gravitate most to it. 
+## Players who enjoy games with cute mechanical characters
+## Rogulite/Rogulike fans
+## Parents and Children
 ## A family-friendly rogue-like
 This is at the heart of our branding. If you look at the top 10 roguelikes on steam, many of them have a darker and/or violent aesthetic, which is not necessarily approachable for all ages. ![Top 10 roguelikes on steam](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/top%2010%20roguelikes%20on%20steam.PNG)  
 (see [https://store.steampowered.com/tags/en/Rogue-like/#p=0&tab=TopRated](https://store.steampowered.com/tags/en/Rogue-like/#p=0&tab=TopRated))
