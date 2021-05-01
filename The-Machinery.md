@@ -87,7 +87,7 @@ To provide a short summary of how the level generation is implemented, it works 
 ![](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/Level%20Generation%20UML.png)
 
 ## Combo System
-Reheat features a simple combo system to incentivize not getting hit. As the player attacks and defeats enemies, a multiplier is incremented. It starts at 1 and goes up by 1 with each defeated enemy and goes up additionally with each item used, if any. Normally a room will offer a reward when all enemies are defeated (see Upgrades), but with a more impressive combo score, an enhanced reward will be given to the player.
+Reheat features a simple combo system to incentivize not getting hit. As the player attacks and defeats enemies, a multiplier is incremented. It starts at 1 and goes up by 1 with each defeated enemy and goes up additionally with each item used, if any. Normally a room will offer a reward when all enemies are defeated (see [Upgrades](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery#upgrades)), but with a more impressive combo score, an enhanced reward will be given to the player.
 
 ## Timer System
 Upon completion of a level (one series of connected rooms) the player will be presented with a button that activated a timer. Upon pressing, all the items and enemies will respawn and the player will be given 1-2 minutes to quickly rush through the level. Getting to the exit should be easy, but the additional time can be used to acquire additional upgrades if enemies can be defeated quick enough.
@@ -115,7 +115,7 @@ Turret enemy that does not move and shoots out lightbulbs. Broken bulbs leave gl
 On the top right corner of the screen, a mini-map will be displayed that shows where the player is in the level.
 
 # Upgrades
-Upgrades that can be bought from Resistance-sympathetic shops, will drop from defeated enemies or be rewarded to the player upon defeating all enemies within a room. These provide passive upgrades to the player character. A player will be able to hold 4 of these upgrades at a time (however this number may change after balancing).
+Upgrades that can be bought from Resistance-sympathetic shops, will drop from defeated enemies or be rewarded to the player upon defeating all enemies within a room. These provide passive upgrades to the player character. A player will be able to hold 4 of these upgrades at a time (however this number may change after balancing). Upgrades will be assigned a colour to quickly indicate to the player which of them is better than the other. At this stage, we would consider using bronze, silver and gold because it won't require the player to learn a new system of colours (eg. Purple, Orange, Green and Blue in Borderlands) 
 
 The following is a list of sample upgrades from which we will select from when implementing the upgrades for the alpha version of the game.
 
@@ -137,8 +137,8 @@ Adds a damage over time effect to the player's basic beam weapon.
 ## Charge Beam
 Increases the damage of the player's basic beam weapon the longer they fire it without stopping.
 
-## Twin Beam
-Splits the player's basic beam weapon into two.
+## Extra Beam
+Add's an additional beam to the player's basic weapon.
 
 # Environmental Hazards
 Temporary effects for Characters, both damaging and not, these will be renewable consumables that last an area, and combine their effects with upgrades. 
