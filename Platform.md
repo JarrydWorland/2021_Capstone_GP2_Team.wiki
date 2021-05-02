@@ -11,5 +11,3 @@ In conclusion, the reason we choose PC is because of the team familiarity and th
 
 # Other Platforms
 In future, we may consider porting the game to platforms such as the PlayStation and Xbox consoles, or even the Nintendo Switch, since we'll also have built-in support for console controllers. A release on another console depends on the preferred control scheme used by testers as the project evolves in semester 2. The nintendo switch is a particularly relevant console, since Nintendo's primary market of families aligns with our target market for Reheat.
-
-[**<< Previous Page - The Narrative**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Narrative) <<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>> [**Next Page - The Schedule >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Schedule)
