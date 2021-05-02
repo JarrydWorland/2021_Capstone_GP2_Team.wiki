@@ -1,4 +1,4 @@
-You can find more concept art in our [Google Drive](https://drive.google.com/drive/folders/1RvajVUJSEde2E17tCLy9VAXileaf8wY-?usp=sharing).
+**You can find more concept art in our [Google Drive](https://drive.google.com/drive/folders/1RvajVUJSEde2E17tCLy9VAXileaf8wY-?usp=sharing).**
 
 # Character Concepts
 ![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/Concept_Art/character_concept-brain_storming.png)
