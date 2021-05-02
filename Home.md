@@ -2,7 +2,6 @@
 
 ![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/Concept_Art/logo.png)
 
-
 <i>Reheat is a top-down 2D rogue-like twin-stick shooter where you play as Merlin, an anthropomorphic microwave, fighting to abolish the dictorship of the scrap-iron tyrant.</i>
 
 </div>
@@ -19,7 +18,7 @@
 - [Platform](./Platform)
 - [Narrative](./Narrative)
 - Machinery:
-  - [Gameplay Flow](./Machinery:-Gameplay-Flow)
+  - [Gameplay](./Machinery:-Gameplay)
   - [Screens](./Machinery:-Screens)
   - [Heads-up Display](./Machinery:-Heads-up-Display)
   - [Input](./Machinery:-Input)
