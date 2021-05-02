@@ -98,6 +98,8 @@ It will also display a minimap which will show the layout of rooms the player ha
 
 We are considering displaying some kind of indicator while the player holds down their right thumb-stick to aim, this could be a little arrow which rotates around the player pointing in the direction the player is holding the thumb-stick. Whether or not this is necessary will be determined with future play-testing, however introducing it adds additional clutter to the interface so we want to ensure the tradeoff is worth it.
 
+![](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/hud_layout.png)
+
 ## Combo System
 Reheat features a simple combo system to incentivize not getting hit. As the player attacks and defeats enemies, a multiplier is incremented. It starts at 1 and goes up by 1 with each defeated enemy and goes up additionally with each item used, if any. Normally a room will offer a reward when all enemies are defeated (see [Upgrades](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery#upgrades)), but with a more impressive combo score, an enhanced reward will be given to the player.
 
