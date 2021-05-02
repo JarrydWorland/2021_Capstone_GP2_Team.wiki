@@ -82,3 +82,4 @@ player and help fight enemies.
 | Health Up              | Increases the player's maximum health. |
 | Damage over time (DOT) | Adds a damage over time effect to the player's basic beam weapon. |
 | Charge Beam            | Increases the damage of the player's basic beam weapon the longer they fire it without stopping. |
+| Extra Beam             | Add's an additional beam to the player's basic weapon. |
