@@ -7,7 +7,6 @@
 
 </div>
 
-
 ### Contents
 
 - [Home](./Home)
@@ -27,3 +26,4 @@
   - [Environment](./Machinery:-Environment)
   - [Level Generation](./Machinery:-Level-Generation)
   - [Event System](./Machinery:-Event-System)
+- [Trello Board](https://trello.com/b/XQH1f8oP/games-interactivity-capstone)
