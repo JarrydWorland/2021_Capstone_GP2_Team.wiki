@@ -109,8 +109,3 @@ This final version of the game will be the submitted Build for evaluation. This 
 **Feature Development**
 
 **To be Added: Pre-Semester 2**
-
-
-***
-
-[**<< Previous Page - The Platform**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform) <<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>> [**Next Page - The Team >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Team)
