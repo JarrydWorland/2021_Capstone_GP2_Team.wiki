@@ -45,5 +45,3 @@ The floor of the tower is an alternating pattern of metal sheets, meant to resem
 ### Lighting
 
 Lighting will come from lightbulbs hanging from the walls. (Possibly attached to broken lamps?)
-
-[**<< Previous Page - The Machinery**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery) <<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>> [**Next Page - The Platform >>**](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Platform)
