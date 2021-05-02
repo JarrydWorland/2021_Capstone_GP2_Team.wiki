@@ -6,6 +6,7 @@
   - [Affinity Diagram](./Planning-&-Schedule:-Affinity-Diagram)
   - [Level Design](./Planning-&-Schedule:-Level-Design)
   - [Design Pillars](./Planning-&-Schedule:-Design-Pillars)
+  - [Schedule](./Planning-&-Schedule:-Schedule)
 - [Concept Art](./Concept-Art)
 - [Intended Audience & Branding](./Intended-Audience-&-Branding)
 - [Platform](./Platform)
