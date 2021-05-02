@@ -10,7 +10,7 @@
 
 - [Home](./Home)
 - [Team](./Team)
-- [Planning & Schedule:](./schedule)
+- Planning & Schedule:
   - [Affinity Diagram](./Planning-&-Schedule:-Affinity-Diagram)
   - [Level Design](./Planning-&-Schedule:-Level-Design)
   - [Design Pillars](./Planning-&-Schedule:-Design-Pillars)
@@ -27,6 +27,7 @@
   - [Pickups & Upgrades](./Machinery:-Pickups-&-Upgrades)
   - [Enemies](./Machinery:-Enemies)
   - [Environment](./Machinery:-Environment)
+  - [Sound & Music](./Machinery:-Sound-&-Music)
   - [Level Generation](./Machinery:-Level-Generation)
   - [Event System](./Machinery:-Event-System)
 - [Trello Board](https://trello.com/b/XQH1f8oP/games-interactivity-capstone)
