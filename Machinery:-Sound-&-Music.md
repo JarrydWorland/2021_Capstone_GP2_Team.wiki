@@ -1,6 +1,7 @@
 ## Music
 
-Music is fundamentally to driving the narrative experience for the player. 
+Music is fundamental to driving the narrative experience for the player, each track has a purpose for inspiring the player to engage with the game, battling enemies against rhythmically driving tracks, victory music for successfully completing a room and mellow tunes for slower sections so a player can catch their virtual breath. This music will be created by our Composer, in consultation with the creative team and embedded into the game play as part of the Alpha Build.
+ 
 ### Game Loop
 
 * Main Level%
@@ -39,6 +40,8 @@ Music is fundamentally to driving the narrative experience for the player.
 ***
 
 ## Sound
+
+Sound allows for a player to hear actions and reactions from player input. The accessibility afforded by auditory stimuli, allows for players with lower quality vision to still engage with the game and understand what is happening, without relying on sprite changes or particle effects to convey reactions. This projects aims to have every action have an associated sound for Player and AI behaviour.
 
 ### Character
 
