@@ -1,11 +1,14 @@
 ## Music
+
+Music is fundamentally to driving the narrative experience for the player. 
 ### Game Loop
 
-* Main Level
-* 2nd Level
+* Main Level*
+* 2nd Level*
 * Boss Level**
 
-**May utilise a Demonic Version of the Main Level
+* Layers may be added to each Game Loop w
+** May utilise a Demonic Version of the Main Level
 
 ### Passive Tracks
 
