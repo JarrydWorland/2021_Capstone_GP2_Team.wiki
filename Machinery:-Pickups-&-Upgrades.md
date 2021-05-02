@@ -71,3 +71,14 @@ player, however these buffs would likely be less powerful then active upgrades,
 doubly so for one-time-use upgrades. Passive upgrades could range from
 permanent speed or damage buffs to little companions that hover around the
 player and help fight enemies.
+
+# Other Upgrade Ideas
+
+| Upgrade                | Description |
+| ---                    | --- |
+| Range Up               | Increases the range of the player's basic beam weapon. |
+| Width Up               | Increases the width of the player's basic beam weapon. |
+| Speed Increase         | Increases the movement speed of the main character. |
+| Health Up              | Increases the player's maximum health. |
+| Damage over time (DOT) | Adds a damage over time effect to the player's basic beam weapon. |
+| Charge Beam            | Increases the damage of the player's basic beam weapon the longer they fire it without stopping. |
