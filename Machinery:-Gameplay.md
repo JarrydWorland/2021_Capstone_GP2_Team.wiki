@@ -1,4 +1,4 @@
-
+This section will briefly cover some of the core mechanics and concepts that will have a notable effect on the player while they play through the game.
 
 # Shooting
 Reheat uses the same controls as twin-stick shooters. The left stick controls movement and the right stick controls a continuous beam of microwave radiation. You point it at your enemies to damage them over time. Throughout the game you can collect various items that increase the range, damage and width of your beam.
