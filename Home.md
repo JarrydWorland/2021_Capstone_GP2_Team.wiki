@@ -20,7 +20,8 @@
 - [Narrative](./Narrative)
 - Machinery:
   - [Gameplay Flow](./Machinery:-Gameplay-Flow)
-  - [User Interface](./Machinery:-User-Interface)
+  - [Screens](./Machinery:-Screens)
+  - [Heads-up Display](./Machinery:-Heads-up-Display)
   - [Input](./Machinery:-Input)
   - [Pickups & Upgrades](./Machinery:-Pickups-&-Upgrades)
   - [Enemies](./Machinery:-Enemies)
