@@ -2,7 +2,7 @@
 
 - [Home](./Home)
 - [Team](./Team)
-- Planning & Schedule:(./schedule)
+- [Planning & Schedule:](./schedule)
   - [Affinity Diagram](./Planning-&-Schedule:-Affinity-Diagram)
   - [Level Design](./Planning-&-Schedule:-Level-Design)
 - [Concept Art](./Concept-Art)
