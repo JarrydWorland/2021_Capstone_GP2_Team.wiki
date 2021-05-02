@@ -23,6 +23,7 @@
   - [Gameplay](./Machinery:-Gameplay)
   - [Screens](./Machinery:-Screens)
   - [Heads-up Display](./Machinery:-Heads-up-Display)
+  - [Camera](./Machinery:-Camera)
   - [Input](./Machinery:-Input)
   - [Pickups & Upgrades](./Machinery:-Pickups-&-Upgrades)
   - [Enemies](./Machinery:-Enemies)
