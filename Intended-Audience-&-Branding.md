@@ -18,5 +18,5 @@ This is at the heart of our branding. If you look at the top 10 roguelikes on st
 The simplest way to describe family friendly is - no blood and gore and a setting that doesn't hang out in the dark. We want to have a game that is approachable for all ages, but we don't want that to limit the design. Family friendly also specifically relates to gameplay, we want something approachable and not too complex. Many roguelikes require players to memorise what certain upgrades do (Binding of Isaac 2011) or require lots of carefully made decisions (Hades 2020). Since our game wants to focus on a family friendly audience, we want the controls to be simple, but fun and we want the upgrade system to clearly indicate to the player which upgrade is better than another.
 ### What family friends **does not** mean to us
 To us family friendly does not mean an absence of all violence. In our case there is violence, but not on organic creatures, only mechanical appliances.
-# Concepts and Emotions
+## Concepts and Emotions
 The concepts and emotions we want associated with our game are as follows. We want our players to look at our main character and see them as cute and appealing. This is why we're prioritizing the design of our main character first.
