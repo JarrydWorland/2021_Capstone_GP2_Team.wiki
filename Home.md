@@ -36,3 +36,5 @@
   - [Sound & Music](./Machinery:-Sound-&-Music)
   - [Event System](./Machinery:-Event-System)
 - [Trello Board](https://trello.com/b/XQH1f8oP/games-interactivity-capstone)
+
+If you require further clarification on design elements, feel free to email the team at **101096903@student.swin.edu.au**
