@@ -4,10 +4,10 @@ In order for this game to have a wide visual appeal, it's important to incorpora
 
 As part of the Post-Alpha process, the team will conduct an analysis of what kind of juice elements can be incorporated into the game design and be introduced as part of Post-Alpha and PAX Build works. 
 
-## Particle Effects
+### Particle Effects
 
-## Camera Effects
+### Camera Effects
 
-## Scene Transitions
+### Scene Transitions
 
 **Further work will be added to this page Post-Alpha**
