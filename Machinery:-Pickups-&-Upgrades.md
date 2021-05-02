@@ -7,15 +7,18 @@ provide passive effects while the player holds onto them or allow for active
 effects by pressing the associated X,Y,A,B to the D-Pad slot the upgrade was
 placed into.
 
-Since the player is limited to four slots, they will have to compromise and
-adjust their loadout as they play.
+Pickup & Upgrades can be bought from Resistance-sympathetic shops, will drop
+from defeated enemies or be rewarded to the player upon defeating all enemies
+within a room.  Since the player is limited to four slots, they will have to
+compromise and adjust their loadout as they play.
 
 # Rarity
 
 To make it easier for players to make decisions around whether or not they
 should trade out upgrades they are currently using for new ones, we added a
 simple rarity system. There are three simple color-based categories. Bronze,
-Silver and Gold. 
+Silver and Gold. We think this will be easier to grasp then a more complex
+rarity color scheme (e.g. purple, orange, green, and blue in BorderLands).
 
 # Upgrade Types
 
