@@ -10,7 +10,7 @@
   - [Gameplay Flow](./Machinery:-Gameplay-Flow)
   - [User Interface](./Machinery:-User-Interface)
   - [Input](./Machinery:-Input)
-  - [Upgrades](./Machinery:-Upgrades)
+  - [Pickups & Upgrades](./Machinery:-Pickups-&-Upgrades)
   - [Enemies](./Machinery:-Enemies)
   - [Environment](./Machinery:-Environment)
   - [Level Generation](./Machinery:-Level-Generation)
