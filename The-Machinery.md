@@ -86,6 +86,18 @@ To provide a short summary of how the level generation is implemented, it works 
 
 ![](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/Level%20Generation%20UML.png)
 
+# Heads Up Display (HUD)
+
+The heads up display (HUD) is the information overlayed on the screen during gameplay. The goal of the HUD is to provide useful and relevant information to the player without overwelming them or cluttering the screen.
+
+Our HUD will display the players health represented as hearts. Each half can either be a "full heart" or "half heart", meaning that a health value of 10 is displayed as 5 hearts on the hud, if 1 point of damage was done leaving 9 hearts, this would be displayed as 4 hearts and 1 half heart.
+
+It will also display The upgrades that the player currently has equipped, this corrosponds to the D-pad on their controller and so has a similar visual representation on the screen.
+
+It will also display a minimap which will show the layout of rooms the player has visited, this will aid in the players ability to navigate through the environment and identify where they are.
+
+We are considering displaying some kind of indicator while the player holds down their right thumb-stick to aim, this could be a little arrow which rotates around the player pointing in the direction the player is holding the thumb-stick. Whether or not this is necessary will be determined with future play-testing, however introducing it adds additional clutter to the interface so we want to ensure the tradeoff is worth it.
+
 ## Combo System
 Reheat features a simple combo system to incentivize not getting hit. As the player attacks and defeats enemies, a multiplier is incremented. It starts at 1 and goes up by 1 with each defeated enemy and goes up additionally with each item used, if any. Normally a room will offer a reward when all enemies are defeated (see [Upgrades](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/wiki/The-Machinery#upgrades)), but with a more impressive combo score, an enhanced reward will be given to the player.
 
