@@ -8,6 +8,8 @@
 
 **Launched:** 2nd May, 2021   
 **Last Modified:** 2nd May, 2021
+
+**This online wiki is intended as a living document, and may be modified depending on the current scope of the project and the expected requirements for each team member and each build's release.**
 ### Contents
 
 - [Home](./Home)
