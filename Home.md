@@ -10,6 +10,7 @@
 **Last Modified:** 2nd May, 2021
 
 **This online wiki is intended as a living document, and may be modified depending on the current scope of the project and the expected requirements for each team member and each build's release.**
+
 ### Contents
 
 - [Home](./Home)
@@ -33,6 +34,7 @@
   - [Enemies](./Machinery:-Enemies)
   - [Level Generation](./Machinery:-Level-Generation)
   - [Environment](./Machinery:-Environment)
+  - [Juicing](./Machinery:-Juicing-Analysis-and-Implementation)
   - [Sound & Music](./Machinery:-Sound-&-Music)
   - [Event System](./Machinery:-Event-System)
 - [Trello Board](https://trello.com/b/XQH1f8oP/games-interactivity-capstone)
