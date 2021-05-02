@@ -4,7 +4,7 @@ The Reheat team consists of:
 * 4 Software Developers
 * 2 External Contributors
 
-for a total of 9 awesome team members!
+for a total of 9 **awesome** team members!
 
 ### Game Design
 
