@@ -17,3 +17,8 @@ This screen allows the player to customize various technical and non-technical a
 
 # End Screen
 This screen shows when either the player has failed (died) or has completed the final fight and emerged victorious. This screen shows the player various information about their play session such as enemies defeated, maximum combo achieved, time taken and an overall letter grading indicating how well they did.
+
+# State Transition Diagram
+Below is a state transition diagram that depicts how the user can move between screens.
+
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/screen-state-transition-diagram.png)
