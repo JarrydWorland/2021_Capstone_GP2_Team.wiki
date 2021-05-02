@@ -94,6 +94,7 @@ Upon completion of a level (one series of connected rooms) the player will be pr
 
 # Core Gameplay Loop
 ![gameplay loop](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/Gameplay%20Loop%20Flowchart.png)
+The game will loosely work as follows. The player will enter a room, enemies will spawn in. The player will fight them using their laser weapon, and generate a combo. After the enemies are defeated, the player will receive a reward and this reward will be enhanced upon achieving a greater combo level.
 
 # Enemy Types
 
