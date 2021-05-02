@@ -3,9 +3,11 @@ The target demographic for Reheat is a family-friendly audience, primarily focus
 
 Each component of our game tries to capture one kind of demographic and those that enjoy all components of our game will be those that gravitate most to it. These three components are:
 * Players who enjoy games with cute mechanical characters  
-    * The aesthetics of our game are one component that we want to draw in our target demographic. We're leaning towards a more cutesy art style overall to overlap with existing properties.
+    * The aesthetics of our game are one component that we want to draw in our target demographic. We're leaning towards a more cutesy art style overall to overlap with existing properties.   
 * Rogulite/Rogulike fans
-    * We think fans of roguelike games will also be interested in our game. In particular, we see that Pokemon Mystery Dungeon Rescue Team DX, another roguelike aimed at children has sold 1.2 million copies across its lifespan ([https://www.nintendo.co.jp/ir/pdf/2020/200507_3e.pdf](https://www.nintendo.co.jp/ir/pdf/2020/200507_3e.pdf)). In addition, other rogulikes like Hades have solder over a million copies as well so there is a large majority of players who enjoy this sort of game ([https://www.gamasutra.com/view/news/370517/Hades_has_sold_over_1_million_copies_in_under_two_years.php](https://www.gamasutra.com/view/news/370517/Hades_has_sold_over_1_million_copies_in_under_two_years.php))
+    * We think fans of roguelike games will also be interested in our game. In particular, we see that Pokemon Mystery Dungeon Rescue Team DX, another roguelike aimed at children has sold 1.2 million copies across its lifespan ([https://www.nintendo.co.jp/ir/pdf/2020/200507_3e.pdf](https://www.nintendo.co.jp/ir/pdf/2020/200507_3e.pdf)).   
+
+In addition, other rogulikes like Hades have solder over a million copies as well so there is a large majority of players who enjoy this sort of game ([https://www.gamasutra.com/view/news/370517/Hades_has_sold_over_1_million_copies_in_under_two_years.php](https://www.gamasutra.com/view/news/370517/Hades_has_sold_over_1_million_copies_in_under_two_years.php))
 * Parents and Children
     * We also think overall our game will be able to draw in younger players and parents. With the PG aesthetics we are aiming for, we should be able to draw these sorts of players in and retain them with our simplified roguelike gameplay.
 
