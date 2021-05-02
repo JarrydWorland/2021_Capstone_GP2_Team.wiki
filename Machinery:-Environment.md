@@ -2,7 +2,7 @@ The environment of our game is built out of various hand-crafted modular rooms w
 
 # Rooms
 
-Most rooms will contain a selection of doors, as well as some hand-placed enemies, enemy-spawners and environmental hazards. If particular enemies are wanted to create a particular kind of engagement (such as placing a ranged enemy in the corner of the room surrounded by a moat) they can be placed directly, however often the room just wants to have some enemies spawn at particular locations and for that enemy-spawners can be used, which will select a random enemy to spawn.
+Most rooms will contain a selection of doors, as well as some hand-placed enemies, enemy-spawners and environmental hazards. If particular enemies are wanted to create a particular kind of engagement (such as placing a ranged enemy in the corner of the room surrounded by a moat) they can be placed directly, however often the room just wants to have some enemies spawn at particular locations and for that enemy-spawners can be used, which will select a random enemy to spawn. If a room contained enemies, defeating all the enemies will cause the room to spawn some loot, the rarity of which is based on the players combo which they have accumulated.
 
 # Special Rooms
 
