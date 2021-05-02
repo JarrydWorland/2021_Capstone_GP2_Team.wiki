@@ -21,7 +21,7 @@
   - [Enemies](./Machinery:-Enemies)
   - [Level Generation](./Machinery:-Level-Generation)
   - [Environment](./Machinery:-Environment)
-  - [Juicing](./Machinery:-Juicing-Analysis-and-Implementation
+  - [Juicing](./Machinery:-Juicing-Analysis-and-Implementation)
   - [Sound & Music](./Machinery:-Sound-&-Music)
   - [Event System](./Machinery:-Event-System)
 - [Trello Board](https://trello.com/b/XQH1f8oP/games-interactivity-capstone)
