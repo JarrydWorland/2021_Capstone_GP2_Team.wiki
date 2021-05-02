@@ -1,12 +1,12 @@
 - [Home](./Home)
 - [Team](./Team)
-- [Planning & Schedule](./Planning-&-Schedule)
+- Planning & Schedule:
   - [Affinity Diagram](./Planning-&-Schedule:-Affinity-Diagram)
   - [Level Design](./Planning-&-Schedule:-Level-Design)
 - [Intended Audience & Branding](./Intended-Audience-&-Branding)
 - [Platform](./Platform)
 - [Narrative](./Narrative)
-- [Machinery](./Machinery)
+- Machinery:
   - [Gameplay Flow](./Machinery:-Gameplay-Flow)
   - [User Interface](./Machinery:-User-Interface)
   - [Input](./Machinery:-Input)
