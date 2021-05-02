@@ -10,7 +10,7 @@
 - [Platform](./Platform)
 - [Narrative](./Narrative)
 - Machinery:
-  - [Gameplay Flow](./Machinery:-Gameplay-Flow)
+  - [Gameplay](./Machinery:-Gameplay)
   - [Screens](./Machinery:-Screens)
   - [Heads-up Display](./Machinery:-Heads-up-Display)
   - [Input](./Machinery:-Input)
