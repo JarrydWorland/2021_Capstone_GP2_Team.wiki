@@ -5,6 +5,7 @@
 - Planning & Schedule:
   - [Affinity Diagram](./Planning-&-Schedule:-Affinity-Diagram)
   - [Level Design](./Planning-&-Schedule:-Level-Design)
+- [Concept Art](./Concept-Art)
 - [Intended Audience & Branding](./Intended-Audience-&-Branding)
 - [Platform](./Platform)
 - [Narrative](./Narrative)
