@@ -44,6 +44,6 @@ Responsibilities: GitHub Repository, Discord Webhooks
 Role(s): Animator  
 Responsibilities: Animation
 
-**Joshua [Melbourne Polytechnic]**  
+**Joshua Kaneis [Melbourne Polytechnic]**  
 Roles(s): Composer  
 Responsibilities: Music Composition, Sound Effect Composition
