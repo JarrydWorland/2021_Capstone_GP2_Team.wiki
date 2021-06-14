@@ -10,4 +10,4 @@ When the player moves next to items on the floor a popup will appear next to the
 
 We are considering displaying some kind of indicator while the player holds down their right thumb-stick to aim, this could be a little arrow which rotates around the player pointing in the direction the player is holding the thumb-stick. Whether or not this is necessary will be determined with future play-testing, however introducing it adds additional clutter to the interface so we want to ensure the tradeoff is worth it.
 
-![](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/hud_layout.png)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/hud_layout.png)
