@@ -1,7 +1,7 @@
 These are a few examples of level layouts made early in the project:
 
-![Incinerator Level](https://i.imgur.com/SDSDx6K.jpg)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/level_design_1.jpg)
 
-![Car Crusher Level](https://i.imgur.com/qnPEIEj.jpg)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/level_design_2.jpg)
 
-![Scrap Dropzone Level](https://i.imgur.com/d6TbWN5.jpg)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/level_design_3.jpg)
