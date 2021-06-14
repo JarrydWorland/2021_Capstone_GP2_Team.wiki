@@ -14,7 +14,7 @@ In addition, other rogulikes like Hades have solder over a million copies as wel
 ## A family-friendly rogue-like
 This is at the heart of our branding. If you look at the top 10 roguelikes on steam, many of them have a darker and/or violent aesthetic, which is not necessarily approachable for all ages.
 
-![Top 10 roguelikes on steam](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/top%2010%20roguelikes%20on%20steam.PNG)  
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/top_10_roguelikes_on_steam.png)  
 (see [https://store.steampowered.com/tags/en/Rogue-like/#p=0&tab=TopRated](https://store.steampowered.com/tags/en/Rogue-like/#p=0&tab=TopRated))
 ### What family friendly means to us
 The simplest way to describe family friendly is - no blood and gore and a setting that doesn't hang out in the dark. We want to have a game that is approachable for all ages, but we don't want that to limit the design. Family friendly also specifically relates to gameplay, we want something approachable and not too complex. Many roguelikes require players to memorise what certain upgrades do (Binding of Isaac 2011) or require lots of carefully made decisions (Hades 2020). Since our game wants to focus on a family friendly audience, we want the controls to be simple, but fun and we want the upgrade system to clearly indicate to the player which upgrade is better than another.
