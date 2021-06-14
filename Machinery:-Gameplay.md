@@ -28,4 +28,4 @@ The flow of gameplay in Reheat is as follows:
 
 Alternatively, here is a flow chart.
 
-![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/gameplay-flow-chart.png)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/gameplay_flow_chart.png)
