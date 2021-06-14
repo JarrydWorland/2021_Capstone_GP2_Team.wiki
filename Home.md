@@ -15,6 +15,7 @@
 
 - [Home](./Home)
 - [Team](./Team)
+- [Contributing](./Contributing)
 - Planning & Schedule:
   - [Affinity Diagram](./Planning-&-Schedule:-Affinity-Diagram)
   - [Level Design](./Planning-&-Schedule:-Level-Design)
