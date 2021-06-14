@@ -1,13 +1,13 @@
 <div align="center">
 
-![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/Concept_Art/logo.png)
+<img width="512px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/logo.png" />
 
 <i>Reheat is a top-down 2D rogue-like twin-stick shooter where you play as Merlin, an anthropomorphic microwave, fighting to abolish the dictatorship of the scrap-iron tyrant.</i>
 
 </div>
 
 **Launched:** 2nd May, 2021   
-**Last Modified:** 2nd May, 2021
+**Last Modified:** 14th June, 2021
 
 **This online wiki is intended as a living document, and may be modified depending on the current scope of the project and the expected requirements for each team member and each build's release.**
 
@@ -39,4 +39,4 @@
   - [Event System](./Machinery:-Event-System)
 - [Trello Board](https://trello.com/b/XQH1f8oP/games-interactivity-capstone)
 
-If you require further clarification on design elements, feel free to email the team at **101096903@student.swin.edu.au**
+If you require further clarification on design elements, feel free to email the team at **101096903@student.swin.edu.au**.
