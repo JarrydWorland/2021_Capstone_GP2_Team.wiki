@@ -21,4 +21,4 @@ This screen shows when either the player has failed (died) or has completed the 
 # State Transition Diagram
 Below is a state transition diagram that depicts how the user can move between screens.
 
-![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/wiki-images/Non-Unity%20Files/screen-state-transition-diagram.png)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/screen_state_transition_diagram.png)
