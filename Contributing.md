@@ -1,5 +1,7 @@
 There are a couple rules when it comes to contributing to the wiki which are stated below.
 
+* Branches should be named under kebab-case
+    * Example: `add-example-image`.
 * Files should be named under snake case.
     * Example: `example_file.png`
 * Images should be referenced from its raw reference on the main branch.
@@ -14,7 +16,7 @@ git checkout main
 git pull
 
 # Checkout to the branch you want.
-git checkout -b add_example_image
+git checkout -b add-example-image
 
 # Add "example_image.png" to the assets folder (make sure it's using the correct naming convention!).
 
@@ -25,9 +27,9 @@ git add assets/example_file.png
 git commit -m "Add example image"
 
 # Push the commit to the repository.
-git push -u origin add_example_image
+git push -u origin add-example-image
 
-# Create a pull request that merges "add_example_image" into "main".
+# Create a pull request that merges "add-example-image" into "main".
 # Wait for someone else to review / merge the branch in.
 
 # Reference the image in the wiki.
