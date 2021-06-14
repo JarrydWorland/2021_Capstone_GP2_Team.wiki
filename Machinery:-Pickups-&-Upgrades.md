@@ -72,14 +72,18 @@ doubly so for one-time-use upgrades. Passive upgrades could range from
 permanent speed or damage buffs to little companions that hover around the
 player and help fight enemies.
 
-# Other Upgrade Ideas
+# Other Upgrade/Item Ideas
 
-| Upgrade                | Description |
-| ---                    | --- |
-| Range Up               | Increases the range of the player's basic beam weapon. |
-| Width Up               | Increases the width of the player's basic beam weapon. |
-| Speed Increase         | Increases the movement speed of the main character. |
-| Health Up              | Increases the player's maximum health. |
-| Damage over time (DOT) | Adds a damage over time effect to the player's basic beam weapon. |
-| Charge Beam            | Increases the damage of the player's basic beam weapon the longer they fire it without stopping. |
-| Extra Beam             | Add's an additional beam to the player's basic weapon. |
+|Primitive Icon|Icon|Item/Upgrade Name|Passive Effect|Active Effect|
+|---|---|---|---|---|
+|||Range Up|Increases the range of the player's basic beam weapon.||
+|||Width Up/Projectile Size Up|Increases the width of the player's basic beam weapon.||
+|||Speed Increase|Increases the movement speed of the main character.||
+|||Health Up|Increases the player's maximum health.||
+|||Damage over time (DOT)|Adds a damage over time effect to the player's basic beam weapon.||
+|||Charge Beam|Increases the damage of the player's basic beam weapon the longer they fire it without stopping.|
+|||Extra Beam|Adds an additional beam to the player's basic weapon.||
+|||Lifesteal|Increases the player's health when defeating an enemy||
+|||Speed Boost||Increase the player's speed temporarily|
+|||Damage Boost|Increase the player's damage output permanently||
+|||Health Refill||Fill the platyer's health by a predefined amount|
