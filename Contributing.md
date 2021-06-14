@@ -1,7 +1,5 @@
 There are a couple rules when it comes to contributing to the wiki which are stated below.
 
-## Naming Convention
-
 * Files should be named under snake case.
     * Example: `example_file.png`
 * Images should be referenced from its raw reference on the main branch.
