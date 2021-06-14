@@ -1,6 +1,6 @@
 # Project Timeline
 
-![Image for Schedule](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/Non_Unity_Files/Scheduling.png)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/milestone_schedule.png)
 
 **This Schedule page is utilised as a Milestone planning resource for the team. Each Build has a certain amount of Feature objectives to be met before its release. Each build has two build locks that must be observed to ensure a smooth release.**  
 
