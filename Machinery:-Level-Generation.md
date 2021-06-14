@@ -18,4 +18,4 @@ Game designers can also easily adjust the generated level size and which room is
 
 To provide a short summary of how the level generation is implemented, it works as follows. There is an entity in the unity scene called `Level`, this `Level` entity has a component called `LevelManager`, using that component you can adjust the size of the generated level, and which room prefab is used as the starting room. The `LevelManager` uses a static class called the `LevelGenerator` to generate a level when the game starts, it returns a graph-structure of rooms connected together by their doors. The `LevelGenerator` automatically searches for and uses prefabs with a room component attached. The UML diagram for the level generation can be seen below, note that as of writing this the game is in a pre-alpha state and it is highly likely the implementation will change:
 
-![](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/wiki-images/Non-Unity%20Files/Level%20Generation%20UML.png)
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/level_generation_uml.png)
