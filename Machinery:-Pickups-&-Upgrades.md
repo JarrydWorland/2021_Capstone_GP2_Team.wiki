@@ -74,16 +74,16 @@ player and help fight enemies.
 
 # Other Upgrade/Item Ideas
 
-|Primitive Icon|Icon|Item/Upgrade Name|Passive Effect|Active Effect|
+|Primitive Sketch|Icon|Item/Upgrade Name|Passive Effect|Active Effect|
 |---|---|---|---|---|
-|||Range Up|Increases the range of the player's basic beam weapon.||
-|||Width Up/Projectile Size Up|Increases the width of the player's basic beam weapon.||
-|||Speed Increase|Increases the movement speed of the main character.||
-|||Health Up|Increases the player's maximum health.||
-|||Damage over time (DOT)|Adds a damage over time effect to the player's basic beam weapon.||
-|||Charge Beam|Increases the damage of the player's basic beam weapon the longer they fire it without stopping.|
-|||Extra Beam|Adds an additional beam to the player's basic weapon.||
-|||Lifesteal|Increases the player's health when defeating an enemy||
-|||Speed Boost||Increase the player's speed temporarily|
-|||Damage Boost|Increase the player's damage output permanently||
-|||Health Refill||Fill the platyer's health by a predefined amount|
+|![range up sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/range_up.png)||Range Up|Increases the range of the player's basic beam weapon.|N/A|
+|![width up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/projectile_width_or_size_up.png)||Width Up/Projectile Size Up|Increases the width of the player's basic beam weapon.|N/A|
+|||Speed Increase|Increases the movement speed of the main character.|N/A|
+|||Health Up|Increases the player's maximum health.|N/A|
+|![damage over time sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/damage_over_time.png)||Damage over time (DOT)|Adds a damage over time effect to the player's basic beam weapon.|N/A|
+|![charge sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/charge_beam.png)||Charge Beam|Increases the damage of the player's basic beam weapon the longer they fire it without stopping.|
+|![extra beam sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/extra_beam.png)||Extra Beam|Adds an additional beam to the player's basic weapon.|N/A|
+|||Lifesteal|Increases the player's health when defeating an enemy|N/A|
+||![speed up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/speed_up.png)|Speed Boost|N/A|Increase the player's speed temporarily|
+||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|
+||![health refill](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/health_up.png)|Health Refill|N/A|Fill the platyer's health by a predefined amount|
