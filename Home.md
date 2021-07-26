@@ -31,7 +31,7 @@
   - [Heads-up Display](./Machinery:-Heads-up-Display)
   - [Camera](./Machinery:-Camera)
   - [Input](./Machinery:-Input)
-  - [Pickups & Upgrades](./Machinery:-Pickups-&-Upgrades)
+  - [Pickups & Items](./Machinery:-Pickups-&-Items)
   - [Enemies](./Machinery:-Enemies)
   - [Level Generation](./Machinery:-Level-Generation)
   - [Environment](./Machinery:-Environment)
