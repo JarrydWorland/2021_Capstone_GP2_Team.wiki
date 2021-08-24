@@ -1,4 +1,4 @@
-Like many other rogue-like / rogue-lite games, our game will be featuring a top-down camera, with an angle similar to many 2d role playing games such as the older final fantasy games, and Pokemon. Our reasoning behind this camera perspective is that it is very common for the rogue like genre, arguably dating back to the original Rogue game (if you consider ascii graphics to be a top-down camera), primarily one of our heavy inspirations The Binding of Isaac also has this type of camera.
+Like many other rogue-like / rogue-lite games, our game will be featuring a top-down camera, with an angle similar to many 2d role playing games such as the older Final Fantasy games, and Pokémon. Our reasoning behind this camera perspective is that it is very common for the rogue like genre, arguably dating back to the original Rogue game (if you consider ascii graphics to be a top-down camera), primarily one of our heavy inspirations The Binding of Isaac also has this type of camera.
 
 # Focus
 
