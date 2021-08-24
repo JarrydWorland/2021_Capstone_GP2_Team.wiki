@@ -7,8 +7,7 @@ provide passive effects while the player holds onto them or allow for active
 effects by pressing the associated X,Y,A,B to the D-Pad slot the item was
 placed into.
 
-Pickup & Items can be bought from Resistance-sympathetic shops, will drop
-from defeated enemies or be rewarded to the player upon defeating all enemies
+Pickup & Items will be rewarded to the player upon defeating all enemies
 within a room.  Since the player is limited to four slots, they will have to
 compromise and adjust their loadout as they play.
 
