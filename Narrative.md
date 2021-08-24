@@ -12,5 +12,5 @@ Criminal gang responsible for the abduction of the stars in the night sky. Their
 ## Night City
 The city that Merlin works to protect. The city is currently plagued by the villainous Lightbulb gang.
 
-## Lightbulb HQ
-The home base of the Lightbulb Gang. This is where they've stored the stars they've taken from the night sky, and ultimately it is what Merlin is seeking out.
+## Lightbulb Headquarters
+The secret home base of the Lightbulb Gang. This is where they've stored the stars they've taken from the night sky, and ultimately it is what Merlin is seeking out.
