@@ -1,8 +1,14 @@
-| Enemy      | Description |
-| ---        | ---         |
-| Microwave  | The evil counterpart to our protagonist Merlin. Shoots a continuous beam of radiation out of their face and has a average amount of health |
-| Fridge     | A more heavy-duty enemy, fridges have a much greater health pool than other enemies. They also fire cooling jets for ice that can slow down Merlin. |
-| Vacuum     | A support enemy built to either suck Merlin towards enemy attacks, or blow him into environmental hazards. Average Health |
-| Dishwasher | Shoots out water jets that will stun Merlin's fragile electrics. Is a bit tankier than the Microwaves and Vacuums, but not as well built as a fridge. |
-| Toaster    | Shoots burnt toast that shatters on impact, dealing splash damage. |
-| Lamp       | Turret enemy that does not move and shoots out lightbulbs. Broken bulbs leave glass on the ground that damages Merlin when moved over. |
+Under construction...
+
+| Enemy          | Visual Description/Inspiration | Gameplay Description | Gameplay additions from base prefab |
+| ---            | ---                | ---                  | ---                     |
+| Lamp           | An ordinary table lamp that fires light bulbs. | Turret enemy that does not move and shoots out lightbulbs. | |
+| Exploding Lamp | Red variation of base prefab       | | After losing all health, a timer starts and the lamp flashes with an orange colour rapidly, and explodes after 3 seconds. |
+| Artillery Lamp | Dark Blue variation of base prefab           | | Fires a larger, slower and more damaging projectile than the base lamp. |
+| Zapper | Bugzapper/Kerosene Lamp | Moves toward the player (not too fast or too slow as a baseline) and damages the player when it comes into contact with the player. |
+| Exploding Zapper   | Red variation of base prefab      |  | After losing all health, a timer starts and the lamp flashes with an orange colour rapidly, and explodes after 3 seconds. |
+| Zapper++     | TBD               | | |
+| Charger      | Heavy-Duty Handheld Torch | Walks toward the player and stops, charging an attack. The attack aims at the player and tracks their movement for a few seconds before selecting a target, then fires. (This gives the player an opportunity to move out of the way). | |
+| Charger+     | TBD               | | |
+| Charger++    | TBD               | | |
+
