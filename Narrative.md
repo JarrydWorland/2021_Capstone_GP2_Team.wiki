@@ -9,7 +9,7 @@ A detective for the Night City Police Department, Merlin has been tasked with ob
 Criminal gang responsible for the abduction of the stars in the night sky. Their aim is to use the stars to power themselves up, whilst selling the remainder off to the highest bidders.
 
 # Locations
-## Night City
+## Light City
 The city that Merlin works to protect. The city is currently plagued by the villainous Lightbulb gang.
 
 ## Lightbulb Headquarters
