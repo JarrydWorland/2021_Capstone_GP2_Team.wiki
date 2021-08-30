@@ -7,8 +7,8 @@ Under construction...
 | Artillery Lamp | Dark Blue variation of base prefab           | | Fires a larger, slower and more damaging projectile than the base lamp. |
 | Zapper | Bugzapper/Kerosene Lamp | Moves toward the player (not too fast or too slow as a baseline) and damages the player when it comes into contact with the player. |
 | Exploding Zapper   | Red variation of base prefab      |  | After losing all health, a timer starts and the lamp flashes with an orange colour rapidly, and explodes after 3 seconds. |
-| Zapper++     | TBD               | | |
+| Zapper++     | Dark Blue variation of base prefab               | | |
 | Charger      | Heavy-Duty Handheld Torch | Walks toward the player and stops, charging an attack. The attack aims at the player and tracks their movement for a few seconds before selecting a target, then fires. (This gives the player an opportunity to move out of the way). | |
-| Charger+     | TBD               | | |
-| Charger++    | TBD               | | |
+| Charger+     | Red variation of base prefab               | | |
+| Charger++    | Dark Blue variation of base prefab               | | |
 
