@@ -1,9 +1,9 @@
 # Overview
-Merlin, a robotic detective, has been tasked with tracking down the location of stolen light that have been poached by the sinister Lightbulb Gang, who have been terrorizing the citizens of Night City.
+Merlin, a robotic detective, has been tasked with tracking down the location of stolen light that have been poached by the sinister Lightbulb Gang, who have been terrorizing the citizens of Light City.
 
 # Characters
 ## Merlin
-A detective for the Night City Police Department, Merlin has been tasked with returning stolen light to citizens of Night City. He's armed with a standard issue pellet gun for dealing with enemies.
+A detective for the Night City Police Department, Merlin has been tasked with returning stolen light to citizens of Light City. He's armed with a standard issue pellet gun for dealing with enemies.
 
 ## Lightbulb Gang
 Criminal gang responsible for the light theft. They're holding the light hostage, demanding a ransom for its return. Unfortunately for them, Merlin has other ideas.
