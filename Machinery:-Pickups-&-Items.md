@@ -66,6 +66,7 @@ permanent speed or damage buffs to little companions that hover around the
 player and help fight enemies.
 
 # Sample Item list
+These are the items that can be implemented into the final project. It is assumed that not all of these will make it into the final product, and that a subset from this list will be chosen for implementation.
 
 |Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
 |---|---|---|---|---|---|
@@ -88,6 +89,9 @@ player and help fight enemies.
 |||Screen Clear |N/A|N/A|Removes all projectiles in the current room and stops enemies attacking for a short amount of time.|
 |||Grenade |N/A|N/A|When used, Merlin's next shot will be a powerful, AOE explosive attack with particle effects.|
 |||Light of Destruction |N/A|When used, causes damage in an AOE around Merlin, recharges after he has been through the next two rooms|N/A|
+|||Teleporter |N/A|Teleports the player into a random room in the world.|N/A|
+|||Beam Weapon Conversion |Convert's the player's basic weapon into a continuous beam.|N/A|N/A|
+|||Double Shot |Basic projectile attack fires two projectiles instead of one. |N/A|N/A|
 
 # Rarity
 
