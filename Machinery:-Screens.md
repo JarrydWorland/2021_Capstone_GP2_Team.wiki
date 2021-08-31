@@ -16,7 +16,7 @@ This screen is similar to the main menu in that its purpose is to allow the play
 This screen allows the player to customize various technical and non-technical aspects of the game such as resolution and texture sizes, control mappings for controller / keyboard, music and sound volumes.
 
 # End Screen
-This screen shows when either the player has failed (died) or has completed the final fight and emerged victorious. This screen shows the player various information about their play session such as enemies defeated, maximum combo achieved, time taken and an overall letter grading indicating how well they did.
+This screen shows when either the player has failed (died) or has collected all of the keys and emerged victorious. This screen shows the player various information about their play session such as enemies defeated, time taken and an overall letter grading indicating how well they did.
 
 # State Transition Diagram
 Below is a state transition diagram that depicts how the user can move between screens.
