@@ -14,3 +14,7 @@ Environmental hazards are objects that can appear within rooms that are part of 
 | Acid Spill           | Damages Entities if they walk across this, slows Entities, causes damage after entities off the acid spill like the poison(old) status from Pokemon. Melt Status.|
 | Flame Throwers       | Causes Damage to Entities, gives Melts status. |
 | Oil Spill            | Increases Speed of Entities |
+| Electrified Puddle | Damages entities if they walk across |
+| Hole in the Floor | Kills Entities that fall through |
+| Broken Speaker | Stuns Entities that go near it for a brief period of time |
+| Falling Disco Ball | Damages Entities if in landing zone |
