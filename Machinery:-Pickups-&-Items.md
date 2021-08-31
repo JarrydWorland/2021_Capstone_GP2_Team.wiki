@@ -11,13 +11,7 @@ Pickup & Items will be rewarded to the player upon defeating all enemies
 within a room.  Since the player is limited to four slots, they will have to
 compromise and adjust their loadout as they play.
 
-# Rarity
-
-To make it easier for players to make decisions around whether or not they
-should trade out items they are currently using for new ones, we added a
-simple rarity system. There are three simple color-based categories. Bronze,
-Silver and Gold. We think this will be easier to grasp then a more complex
-rarity color scheme (e.g. purple, orange, green, and blue in BorderLands).
+When the player completes a level, finding the key at the end, they will be teleported back to the hub world and will lose any weapons they gained in that particular level.
 
 # Item Types
 
@@ -85,4 +79,20 @@ player and help fight enemies.
 |||Lifesteal|Increases the player's health when defeating an enemy|N/A|N/A|
 ||![speed up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/speed_up.png)|Speed Boost|N/A|Increase the player's speed temporarily|N/A|
 ||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|N/A|
-||![health refill](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/health_up.png)|Health Refill|N/A|Fill the platyer's health by a predefined amount|N/A|
+||![health refill](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/health_up.png)|Health Refill|N/A|Fill the player's health by a predefined amount|N/A|
+|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
+|||Projectile Size+ |Increases the player's rate of fire.|N/A|N/A|
+|||Ice Damage |Modify the player's basic attack so slow down enemies on each hit (or freezing the enemy after an amount of hits after a specific amount of time).|N/A|N/A|
+|||Berserk |Increase the player's damage and rate of fire after defeating an enemy (stacks with itself a limited number of times).|N/A|N/A|
+|||AOE Bullets |Adds a particle effect to the player's basic attack that now causes damage in an area of effect.|N/A|N/A|
+|||Screen Clear |N/A|N/A|Removes all projectiles in the current room and stops enemies attacking for a short amount of time.|
+|||Grenade |N/A|N/A|When used, Merlin's next shot will be a powerful, AOE explosive attack with particle effects.|
+|||Light of Destruction |N/A|When used, causes damage in an AOE around Merlin, recharges after he has been through the next two rooms|N/A|
+
+# Rarity
+
+To make it easier for players to make decisions around whether or not they
+should trade out items they are currently using for new ones, we added a
+simple rarity system. There are three simple color-based categories. Bronze,
+Silver and Gold. We think this will be easier to grasp then a more complex
+rarity color scheme (e.g. purple, orange, green, and blue in BorderLands).
