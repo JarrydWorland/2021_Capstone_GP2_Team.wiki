@@ -96,6 +96,7 @@ These are the items that can be implemented into the final project. It is assume
 |||Charged Body |Damages enemies that come into contact with the player.|N/A|N/A|
 |||Shielding Projectile |Player projectiles can now destroy enemy projectiles.|N/A|N/A|
 |||Ghost Weapon |Player's basic weapon can now pass through obstacles (but not into other rooms)|N/A|N/A|
+|||Homing Weapon |Player's basic weapon now pathfinds toward the nearest enemy.|N/A|N/A|
 
 # Deprecated Items
 |Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
