@@ -93,6 +93,9 @@ These are the items that can be implemented into the final project. It is assume
 |||Double Item |N/A|N/A|Destroys itself and places 2 random items on the ground (except for double item)|
 |||Piercing Shot |Makes player projectiles pierce through enemies, damaging those behind them.|N/A|N/A|
 |||Projectile Speed |Increases the speed of player projectiles.|N/A|N/A|
+|||Charged Body |Damages enemies that come into contact with the player.|N/A|N/A|
+|||Shielding Projectile |Player projectiles can now destroy enemy projectiles.|N/A|N/A|
+|||Ghost Weapon |Player's basic weapon can now pass through obstacles (but not into other rooms)|N/A|N/A|
 
 # Deprecated Items
 |Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
