@@ -11,7 +11,7 @@ Pickup & Items will be rewarded to the player upon defeating all enemies
 within a room.  Since the player is limited to four slots, they will have to
 compromise and adjust their loadout as they play.
 
-When the player completes a level, finding the key at the end, they will be teleported back to the hub world and will lose any weapons they gained in that particular level.
+When the player completes a level, finding the key at the end, they will be teleported back to the hub world with all of their collected items intact. They will only lose their items upon death, or game reset. This is because the reward of the game should not coincide with the loss of progress in collecting items.
 
 # Item Types
 
@@ -70,17 +70,13 @@ These are the items that can be implemented into the final project. It is assume
 
 |Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
 |---|---|---|---|---|---|
-|![range up sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/range_up.png)||Range Up|Increases the range of the player's basic beam weapon.|N/A|N/A|
-|![width up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/projectile_width_or_size_up.png)||Width Up/Projectile Size Up|Increases the width of the player's basic beam weapon.|N/A|N/A|
 |||Speed Increase|Increases the movement speed of the main character.|N/A|N/A|
 |||Health Up|Increases the player's maximum health.|N/A|N/A|
 |![damage over time sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/damage_over_time.png)||Damage over time (DOT)|Adds a damage over time effect to the player's basic beam weapon.|N/A|N/A|
-|![charge sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/charge_beam.png)||Charge Beam|Increases the damage of the player's basic beam weapon the longer they fire it without stopping.|N/A|
-|![extra beam sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/extra_beam.png)||Extra Beam|Adds an additional beam to the player's basic weapon.|N/A|N/A|
 |||Lifesteal|Increases the player's health when defeating an enemy|N/A|N/A|
 ||![speed up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/speed_up.png)|Speed Boost|N/A|Increase the player's speed temporarily|N/A|
 ||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|N/A|
-||![health refill](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/health_up.png)|Health Refill|N/A|Fill the player's health by a predefined amount|N/A|
+||![health refill](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/health_up.png)|Health Refill|N/A|Fill the player's health by a predefined amount. Recharges after two rooms have been completed.|N/A|
 |||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
 |||Projectile Size+ |Increases the player's rate of fire.|N/A|N/A|
 |||Ice Damage |Modify the player's basic attack so slow down enemies on each hit (or freezing the enemy after an amount of hits after a specific amount of time).|N/A|N/A|
@@ -91,7 +87,20 @@ These are the items that can be implemented into the final project. It is assume
 |||Light of Destruction |N/A|When used, causes damage in an AOE around Merlin, recharges after he has been through the next two rooms|N/A|
 |||Teleporter |N/A|Teleports the player into a random room in the world.|N/A|
 |||Beam Weapon Conversion |Convert's the player's basic weapon into a continuous beam.|N/A|N/A|
-|||Double Shot |Basic projectile attack fires two projectiles instead of one. |N/A|N/A|
+|||Additional Projectile |Basic attack fires an additional projectile. |N/A|N/A|
+|||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|
+|||Revenge | Increases player damage proportionally with the amount of health missing |N/A|N/A|
+|||Double Item |N/A|N/A|Destroys itself and places 2 random items on the ground (except for double item)|
+|||Piercing Shot |Makes player projectiles pierce through enemies, damaging those behind them.|N/A|N/A|
+|||Projectile Speed |Increases the speed of player projectiles.|N/A|N/A|
+
+# Deprecated Items
+|Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
+|---|---|---|---|---|---|
+|![range up sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/range_up.png)||Range Up|Increases the range of the player's basic beam weapon.|N/A|N/A|
+|![width up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/projectile_width_or_size_up.png)||Width Up/Projectile Size Up|Increases the width of the player's basic beam weapon.|N/A|N/A|
+|![charge sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/charge_beam.png)||Charge Beam|Increases the damage of the player's basic beam weapon the longer they fire it without stopping.|N/A|
+|![extra beam sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/extra_beam.png)||Extra Beam|Adds an additional beam to the player's basic weapon.|N/A|N/A|
 
 # Rarity
 
