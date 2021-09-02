@@ -11,6 +11,10 @@ Below are a few selected images of concept art, however there are more on our [G
 ## Character Concept 3 - 30th April, 2021 | Enemy Character 1, a polished example of an enemy unit in game as a tank-like unit
 <img width="768px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/enemy_concept_art.png" />
 
+## Character Concept 4 - 25th August, 2021 | Enemy Character 2, a demonstration example of a second enemy unit akin to a camping lamp
+<img width="768px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/Enemy%202%20front%20glowing%20.png" />
+
+
 # Environment Concepts
 
 ## Environment Concept 1 - 30th April, 2021 | Tech Environment, a late-game map variant filled with technological artefacts and lighting
