@@ -1,12 +1,54 @@
-# Project Timeline
-
-![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/milestone_schedule.png)
+# Project Timeline - Semester 2
+## Semester 1 Project Timeline Below
 
 **This Schedule page is utilised as a Milestone planning resource for the team. Each Build has a certain amount of Feature objectives to be met before its release. Each build has two build locks that must be observed to ensure a smooth release.**  
 
 **Feature Lock:** This Time lock, usually scheduled two weeks before the build release, is an indicator to finalise work on a system or feature so it can be integrated and tested. Additional work on features will be embedded in future builds. From here on, only integration work and bug testing should be completed.   
 
 **Dev Lock:** This time lock, usually scheduled one week before the build release, is an indicator to finalise integration work and asset placement. From here on only bug testing and fixing should be completed.  
+
+### Post-Alpha Refactor
+
+**Feature Lock: N/A**
+
+**Dev Lock: 2/08/2021**
+
+**No Formal Release**
+
+
+
+### BTG Test Build
+
+**Feature Lock: 30/08/2021**
+
+**Dev Lock: 6/09/2021**
+
+**Planned Release: 10th September, 2021**
+
+
+### Demo Release Build
+
+**Feature Lock: 27/09/2021**
+
+**Dev Lock: 30/09/2021**
+
+**Planned Release: 5th October, 2021**
+
+
+
+### Full Release Build
+
+**Feature Lock: 25/10/2021**
+
+**Dev Lock: 1/11/2021**
+
+**Planned Release: 5th November, 2021**
+
+
+
+# Project Timeline - Semester 1
+
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/milestone_schedule.png)
 
 ### Pre-Alpha Build
 
