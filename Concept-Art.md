@@ -17,4 +17,4 @@ Below are a few selected images of concept art, however there are more on our [G
 <img width="768px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/environment_concept_art.png" />
 
 ## Environment Concept 2 - 28th August, 2021 | Tech/Club Environment, a gameplay map variant filled with window and light elements
-<img width="768px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/Environment_beta.png />
+<img width="768px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/Environment_beta.png" />
