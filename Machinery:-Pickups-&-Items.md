@@ -70,34 +70,35 @@ These are the items that can be implemented into the final project. It is assume
 
 |Priority|Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
 |---|---|---|---|---|---|---|
-||||Speed Increase|Increases the movement speed of the main character.|N/A|N/A|
-||||Health Up|Increases the player's maximum health.|N/A|N/A|
-||![damage over time sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/damage_over_time.png)||Damage over time (DOT)|Adds a damage over time effect to the player's basic beam weapon.|N/A|N/A|
-||||Lifesteal|Increases the player's health when defeating an enemy|N/A|N/A|
-|||![speed up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/speed_up.png)|Speed Boost|N/A|Increase the player's speed temporarily|N/A|
-|||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|N/A|
-|||![health refill](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/health_up.png)|Health Refill|N/A|Fill the player's health by a predefined amount. Recharges after two rooms have been completed.|N/A|
-||||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
-||||Projectile Size+ |Increases the player's rate of fire.|N/A|N/A|
-||||Ice Damage |Modify the player's basic attack so slow down enemies on each hit (or freezing the enemy after an amount of hits after a specific amount of time).|N/A|N/A|
-||||Berserk |Increase the player's damage and rate of fire after defeating an enemy (stacks with itself a limited number of times).|N/A|N/A|
-||||AOE Bullets |Adds a particle effect to the player's basic attack that now causes damage in an area of effect.|N/A|N/A|
-||||Screen Clear |N/A|N/A|Removes all projectiles in the current room and stops enemies attacking for a short amount of time.|
-||||Grenade |N/A|N/A|When used, Merlin's next shot will be a powerful, AOE explosive attack with particle effects.|
-||||Light of Destruction |N/A|When used, causes damage in an AOE around Merlin, recharges after he has been through the next two rooms|N/A|
-||||Teleporter |N/A|Teleports the player into a random room in the world.|N/A|
-||||Beam Weapon Conversion |Convert's the player's basic weapon into a continuous beam.|N/A|N/A|
-||||Additional Projectile |Basic attack fires an additional projectile. |N/A|N/A|
-||||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|
-||||Revenge | Increases player damage proportionally with the amount of health missing |N/A|N/A|
-||||Double Item |N/A|N/A|Destroys itself and places 2 random items on the ground (except for double item)|
-||||Piercing Shot |Makes player projectiles pierce through enemies, damaging those behind them.|N/A|N/A|
-||||Projectile Speed |Increases the speed of player projectiles.|N/A|N/A|
-||||Charged Body |Damages enemies that come into contact with the player.|N/A|N/A|
-||||Shielding Projectile |Player projectiles can now destroy enemy projectiles.|N/A|N/A|
-||||Ghost Weapon |Player's basic weapon can now pass through obstacles (but not into other rooms)|N/A|N/A|
-||||Homing Weapon |Player's basic weapon now pathfinds toward the nearest enemy.|N/A|N/A|
-||||Map |N/A|N/A|Reveals entire map.|
+|High|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
+|High|||Projectile Size+ |Increases the player's rate of fire.|N/A|N/A|
+|High|||Health Up|Increases the player's maximum health.|N/A|N/A|
+|High|||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|
+|High|||Revenge | Increases player damage proportionally with the amount of health missing |N/A|N/A|
+|High|||Beam Weapon Conversion |Convert's the player's basic weapon into a continuous beam.|N/A|N/A|
+|High|||Health Consumable|N/A|N/A|Refill's players health to maximum and is discarded upon being used.|
+|Medium|||Speed Increase|Increases the movement speed of the main character.|N/A|N/A|
+|Medium||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|N/A|
+|Medium|||Homing Weapon |Player's basic weapon now pathfinds toward the nearest enemy.|N/A|N/A|
+|Medium|||Map |N/A|N/A|Reveals entire map.|
+|Medium|||Berserk |Increase the player's damage and rate of fire after defeating an enemy (stacks with itself a limited number of times).|N/A|N/A|
+|Medium|||AOE Bullets |Adds a particle effect to the player's basic attack that now causes damage in an area of effect.|N/A|N/A|
+|Medium|||Additional Projectile |Basic attack fires an additional projectile. |N/A|N/A|
+|Medium|![damage over time sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/damage_over_time.png)||Damage over time (DOT)|Adds a damage over time effect to the player's basic beam weapon.|N/A|N/A|
+|Medium|||Lifesteal|Increases the player's health when defeating an enemy|N/A|N/A|
+|Low||![speed up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/speed_up.png)|Speed Boost|N/A|Increase the player's speed temporarily|N/A|
+|Low||![health refill](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/health_up.png)|Health Refill|N/A|Fill the player's health by a predefined amount. Recharges after two rooms have been completed.|N/A|
+|Low|||Ice Damage |Modify the player's basic attack so slow down enemies on each hit (or freezing the enemy after an amount of hits after a specific amount of time).|N/A|N/A|
+|Low|||Screen Clear |N/A|N/A|Removes all projectiles in the current room and stops enemies attacking for a short amount of time.|
+|Low|||Grenade |N/A|N/A|When used, Merlin's next shot will be a powerful, AOE explosive attack with particle effects.|
+|Low|||Light of Destruction |N/A|When used, causes damage in an AOE around Merlin, recharges after he has been through the next two rooms|N/A|
+|Low|||Teleporter |N/A|Teleports the player into a random room in the world.|N/A|
+|Low|||Double Item |N/A|N/A|Destroys itself and places 2 random items on the ground (except for double item)|
+|Low|||Piercing Shot |Makes player projectiles pierce through enemies, damaging those behind them.|N/A|N/A|
+|High|||Projectile Speed |Increases the speed of player projectiles.|N/A|N/A|
+|Low|||Charged Body |Damages enemies that come into contact with the player.|N/A|N/A|
+|Low|||Shielding Projectile |Player projectiles can now destroy enemy projectiles.|N/A|N/A|
+|Low|||Ghost Weapon |Player's basic weapon can now pass through obstacles (but not into other rooms)|N/A|N/A|
 
 # Deprecated
 |Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
@@ -106,7 +107,6 @@ These are the items that can be implemented into the final project. It is assume
 |![width up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/projectile_width_or_size_up.png)||Width Up/Projectile Size Up|Increases the width of the player's basic beam weapon.|N/A|N/A|
 |![charge sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/charge_beam.png)||Charge Beam|Increases the damage of the player's basic beam weapon the longer they fire it without stopping.|N/A|
 |![extra beam sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/extra_beam.png)||Extra Beam|Adds an additional beam to the player's basic weapon.|N/A|N/A|
-|High|||Health Consumable|N/A|N/A|Refill's players health to maximum and is discarded upon being used.|
 
 # Rarity
 
