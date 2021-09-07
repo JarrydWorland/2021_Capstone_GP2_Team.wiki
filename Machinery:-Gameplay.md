@@ -17,3 +17,7 @@ The flow of gameplay in Reheat is as follows:
 Alternatively, here is a flow chart.
 
 ![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/gameplay_flow_chart.png)
+
+# Goal
+
+The goal of the game that motivates the player will be for the player to obtain three keycards to unlock the final room in the hub area, which will end the game.
