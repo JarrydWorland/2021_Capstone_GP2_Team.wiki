@@ -6,7 +6,11 @@
 
 </div>
 
+<div align="center">
+
 <img width="256px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/NewWikiContent/assets/logos/teamlogo_w_letter.png" />
+
+</div>
 
 **Launched:** 2nd May, 2021   
 **Last Modified:** 9th September, 2021
