@@ -1,6 +1,8 @@
 # Project Timeline - Semester 2
 ## Semester 1 Project Timeline Below
 
+![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/NewWikiContent/assets/Milestone_sem2.png)
+
 **This Schedule page is utilised as a Milestone planning resource for the team. Each Build has a certain amount of Feature objectives to be met before its release. Each build has two build locks that must be observed to ensure a smooth release.**  
 
 **Feature Lock:** This Time lock, usually scheduled two weeks before the build release, is an indicator to finalise work on a system or feature so it can be integrated and tested. Additional work on features will be embedded in future builds. From here on, only integration work and bug testing should be completed.   
