@@ -10,6 +10,8 @@
 
 <img width="256px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/NewWikiContent/assets/logos/teamlogo_w_letter.png" />
 
+<i>This project is developed by Quasar Monkeys, consisting of students and friends of Swinburne University of Technology (Melbourne, Australia) (2021)</i>
+
 </div>
 
 **Launched:** 2nd May, 2021   
