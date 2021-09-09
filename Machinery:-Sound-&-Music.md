@@ -45,8 +45,8 @@ Sound allows for a player to hear actions and reactions from player input. The a
 
 ### Character
 
-* Movement - Could differ on different terrain
-* Weapon
+* Movement - Not required for fast-paced movement
+* Weapon (including Weapon Variants)
 * Destroyed
 * Upgrade Pickup
 * Upgrade Dropped
@@ -64,6 +64,8 @@ Sound allows for a player to hear actions and reactions from player input. The a
 
 * Ambience - Such as Wind, Weather or Insects
 * Point Ambience - Such as Flame, Hazards or Electricity
+* Room Transitions
+* Doors Open/Closed
 
 ### Menu
 
