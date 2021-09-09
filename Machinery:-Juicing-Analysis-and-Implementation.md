@@ -4,28 +4,40 @@ In order for this game to have a wide visual appeal, it's important to incorpora
 
 As part of the Post-Alpha process, the team conducted an analysis across the full gameplay experience, to generate ideas that adjust quality of life improvements, accessibility triggers and various special effects. Below is a summary of the juicing techniques that were ideated, including those that won't be incorporated as part of the final release. 
 
-### Particle Effects **Committed**
+### Particle Effects 
+**Committed**
 
-### Menu Animations **Committed**
+### Menu Animations 
+**Committed**
 
-### Additional Feedback Triggers **Committed**
+### Additional Feedback Triggers 
+**Committed**
 
-### Audio/Music Dynamic Adjustment **Committed**
+### Audio/Music Dynamic Adjustment 
+**Committed**
 
-### Idle Animations **Shelved**
+### Idle Animations 
+**Shelved**
 
-### Background Effects **Shelved**
+### Background Effects 
+**Shelved**
 
-### Minimap **Committed**
+### Minimap 
+**Committed**
 
-### Lighting Effects **Shelved**
+### Lighting Effects 
+**Shelved**
 
-### Narrative Animation **Committed**
+### Narrative Animation 
+**Committed**
 
-### Camera Effects **Committed**
+### Camera Effects 
+**Committed**
 
-### Scene Transitions Animations **Committed**
+### Scene Transitions Animations 
+**Committed**
 
-### Adaptive Music Soundtrack **Shelved**
+### Adaptive Music Soundtrack 
+**Shelved**
 
 **Further work will be added to this page Post-Alpha**
