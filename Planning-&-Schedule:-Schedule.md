@@ -1,5 +1,5 @@
 # Project Timeline - Semester 2
-### Semester 1 Project Timeline Below
+### --- Semester 1 Project Timeline Below ---
 
 ![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/NewWikiContent/assets/Milestone_sem2.png)
 
