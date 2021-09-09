@@ -7,8 +7,11 @@ As part of the Post-Alpha process, the team conducted an analysis across the ful
 ### Particle Effects 
 **Committed**
 
+Particle Effects are a creative and common way to introduce juice into an environment, able to denote activation, change of state or environmental ambiance - These can be resource intensive, and can slow down performance if tens of effects are included in an instance of a scene. 
+
 ### Menu Animations 
 **Committed**
+
 
 ### Additional Feedback Triggers 
 **Committed**
@@ -40,4 +43,4 @@ As part of the Post-Alpha process, the team conducted an analysis across the ful
 ### Adaptive Music Soundtrack 
 **Shelved**
 
-**Further work will be added to this page Post-Alpha**
+While not a exhaustive list, these are some of the ideas and elements that will be incorporated into the game, time permitting. 
