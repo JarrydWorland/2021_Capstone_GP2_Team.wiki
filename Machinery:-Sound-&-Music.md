@@ -56,7 +56,7 @@ Sound allows for a player to hear actions and reactions from player input. The a
 ### Enemies
 
 * Movement
-* Weapon
+* Weapon variants
 * Destroyed
 * Damaged
 
