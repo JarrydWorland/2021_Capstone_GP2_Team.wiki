@@ -2,7 +2,7 @@
 
 <img width="512px" src="https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/NewWikiContent/assets/logos/LED%20Game%20logo_ver2.png" />
 
-<i>LED - Light Extraction Droid, is a top-down 2D rogue-like twin-stick shooter where you play as Merlin, an P.I. Droid, attempting to return the stolen light to the citizens of Light City.</i>
+<i>LED - Light Extraction Droid, is a top-down 2D rogue-like twin-stick shooter where you play as Merlin, a P.I. Droid, attempting to return the stolen light to the citizens of Light City.</i>
 
 </div>
 
