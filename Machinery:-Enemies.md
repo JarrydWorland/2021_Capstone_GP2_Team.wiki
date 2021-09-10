@@ -1,4 +1,4 @@
-Under construction...
+
 
 | Enemy          | Visual Description/Inspiration | Gameplay Description | Gameplay additions from base prefab |
 | ---            | ---                | ---                  | ---                     |
