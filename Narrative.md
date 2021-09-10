@@ -6,7 +6,7 @@ Merlin, a robotic detective, has been tasked with tracking down the location of 
 A detective for the Light City Police Department, Merlin has been tasked with returning stolen light to citizens of Light City. He's armed with a standard issue pellet gun for dealing with enemies.
 
 ## Lightbulb Gang
-Criminal gang responsible for the light theft. They're holding the light hostage, demanding a ransom for its return. Unfortunately for them, Merlin has other ideas.
+Criminal gang responsible for the light theft. They've stolen the city's light to power up their own nightclub.
 
 # Locations
 ## Light City
