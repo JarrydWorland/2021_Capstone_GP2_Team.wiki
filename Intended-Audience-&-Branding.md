@@ -1,5 +1,5 @@
 # Target Demographic
-The target demographic for Reheat is a family-friendly audience, primarily focused on younger players, in a similar vein to a pixar/disney animated movie. We want the game to be focused around younger players who haven't played roguelikes before, but we also don't want to alienate other players who've played roguelikes before. 
+The target demographic for LED (formerly Reheat) is a family-friendly audience, primarily focused on younger players, in a similar vein to a pixar/disney animated movie. We want the game to be focused around younger players who haven't played roguelikes before, but we also don't want to alienate other players who've played roguelikes before. 
 
 Each component of our game tries to capture one kind of demographic and those that enjoy all components of our game will be those that gravitate most to it. These three components are:
 * Players who enjoy games with cute mechanical characters  
