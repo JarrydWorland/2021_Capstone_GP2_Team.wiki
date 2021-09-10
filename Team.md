@@ -32,7 +32,7 @@ Responsibilities: Movement, Environmental Hazards
 
 **[Jarryd Worland](https://github.com/JarrydWorland) [101096903]**  
 Role(s): Producer, Programmer  
-Responsibilities: Scheduling
+Responsibilities: Scheduling, Team Tools, Team Management
 
 **[Nathan Roberts](https://github.com/102113528) [102113528]**  
 Role(s): Programmer  
