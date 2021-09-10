@@ -1,4 +1,4 @@
-The Reheat team consists of:
+The Quasar Monkeys team consists of:
 
 * 3 Game Designers
 * 4 Software Developers
