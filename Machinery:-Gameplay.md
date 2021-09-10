@@ -14,6 +14,8 @@ The flow of gameplay in LED is as follows:
   * Otherwise, fight another enemy.
 * Enter the next room.
 
+_The original game concept envisioned a combo system to reward the player with better item drops as the game progresses, however this has been shelved currently._
+
 Alternatively, here is a flow chart.
 
 ![](https://raw.githubusercontent.com/JarrydWorland/2021_Capstone_GP2_Team/main/assets/gameplay_flow_chart.png)
