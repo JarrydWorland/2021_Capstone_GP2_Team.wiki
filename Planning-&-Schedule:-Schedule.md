@@ -27,6 +27,9 @@ With the first half of development with the release of the Alpha prototype, deve
 * Bug Fixes
 
 
+***
+
+
 ### BTG Test Build
 
 **Feature Lock: 30/08/2021**
@@ -60,6 +63,8 @@ The first stage of formal development in Semester 2. A big focus will on improvi
 * Game Name Finalisation
 
 
+***
+
 
 ### Demo Release Build
 
@@ -92,6 +97,8 @@ _**More Feature development initiatives may be added upon feedback received from
 * Demo Game Release
 
 
+***
+
 
 ### Full Release Build
 
@@ -118,6 +125,8 @@ The final phase of the project. Coming off the end of Melbourne International Ga
 **More Feature development initiatives may be added upon feedback received from the previous build**
 
 Upon the release of the Full Release Build (v1.0) the team currently has no plans to continue development, due to other commitments across University study and career finding. However there is potential for further development if time allows
+
+***
 
 ***
 
