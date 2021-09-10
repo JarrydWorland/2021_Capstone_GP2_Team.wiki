@@ -143,7 +143,7 @@ Upon the release of the Full Release Build (v1.0) the team currently has no plan
 
 **Release: 12/05/2021**
 
-This is the preliminary build for Reheat. This is a pre-alpha to be shown to members of Behind the Game, assessing game interest and understanding how players interact with the game.
+This is the preliminary build for LED (formerly Reheat). This is a pre-alpha to be shown to members of Behind the Game, assessing game interest and understanding how players interact with the game.
 
 The team should aim to have basic features designed and implemented. Quality of Life is secondary to feature rollout
 
