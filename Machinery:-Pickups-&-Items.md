@@ -70,6 +70,7 @@ These are the items that can be implemented into the final project. It is assume
 
 |Priority|Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
 |---|---|---|---|---|---|---|
+|High|||Keycard|N/A|N/A|Teleports the player back to the hub scene, increments the keycard counter and discards all other items.|
 |High|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
 |High|||Projectile Size+ |Increases the player's rate of fire.|N/A|N/A|
 |High|||Health Up|Increases the player's maximum health.|N/A|N/A|
