@@ -17,6 +17,17 @@ The main hub area contains a door that leads to the main game scene, as well as 
 
 Environmental hazards are objects that can appear within rooms that are part of the environment, these objects are capable of damaging or otherwise negatively effecting the player. 
 
+# Hazards
+
+| Environmental Hazard | Description |
+| ---                  | ---         |
+| Spikes         |Damages entities if they walk across.|
+| Water Puddle          |Increases Speed of Entities that walk across it.|
+
+# Potential Hazards
+
+The following hazards we would like to implement, but do not necessarily make sense given the change in setting.
+
 | Environmental Hazard | Description |
 | ---                  | ---         |
 | Broken Glass         | Damages entities if they walk across, Slows Entities while on the glass. |
