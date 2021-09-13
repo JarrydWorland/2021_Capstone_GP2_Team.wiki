@@ -7,7 +7,7 @@ Most rooms will contain a selection of doors, as well as some hand-placed enemie
 # Tutorial Scene
 When the player begins the game for the first time, they will be put into the opening tutorial Scene. The player will initially be dropped into a room that looks more or less like the other rooms in the game, except the controls will be clearly displayed on the ground they are standing on (moving and shooting to start with).
 
-The door will open and the player will enter a room with a single lamp enemy that fires very slowly compared to other lamps. When this enemy is defeated, a tutorial item will drop to help the player practice picking up and using items. This item is described on the items page, but will also be described here. It is a consumable item that simply opens the door and destroys itself upon use. The door will then take them to the main hub scene.
+The door will open and the player will enter a room with a single lamp enemy that fires very slowly compared to other lamps. When this enemy is defeated the doors will not open as usual. Instead, a tutorial item will drop to help the player practice picking up and using items. This item is described on the items page, but will also be described here. It is a consumable item that simply opens the door and destroys itself upon use. The door will then take them to the main hub scene.
 
 # "Hub" Scene
 
