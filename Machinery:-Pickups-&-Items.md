@@ -72,7 +72,7 @@ These are the items that can be implemented into the final project. It is assume
 |---|---|---|---|---|---|---|
 |High+|||Keycard|N/A|N/A|Teleports the player back to the hub scene, increments the keycard counter and discards all other items.|
 |High|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
-|High|||Projectile Size+ |Increases the player's rate of fire.|N/A|N/A|
+|High|||Projectile Size+ |Increases the size of the player's projectiles.|N/A|N/A|
 |High|||Health Up|Increases the player's maximum health.|N/A|N/A|
 |High|||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|
 |High|||Revenge | Increases player damage proportionally with the amount of health missing |N/A|N/A|
