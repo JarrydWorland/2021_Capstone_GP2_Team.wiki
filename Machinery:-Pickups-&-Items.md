@@ -72,6 +72,7 @@ These are the items that can be implemented into the final project. It is assume
 |---|---|---|---|---|---|---|
 |High+|||Keycard|N/A|N/A|Teleports the player back to the hub scene, increments the keycard counter and discards all other items.|
 |High|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
+|High|||Tutorial Item #1 |N/A|N/A|Item that has to be used before the tutorial is considered complete. The initial idea with this was to make it open the last door in the tutorial room. This item is not a keycard and should not be considered a keycard.|
 |High|||Projectile Size+ |Increases the size of the player's projectiles.|N/A|N/A|
 |High|||Health Up|Increases the player's maximum health.|N/A|N/A|
 |High|||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|
