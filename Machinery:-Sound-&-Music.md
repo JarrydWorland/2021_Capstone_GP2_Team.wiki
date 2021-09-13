@@ -1,22 +1,20 @@
 ## Music
 
-Music is fundamental to driving the narrative experience for the player, each track has a purpose for inspiring the player to engage with the game, battling enemies against rhythmically driving tracks, victory music for successfully completing a room and mellow tunes for slower sections so a player can catch their virtual breath. This music will be created by our Composer, in consultation with the creative team and embedded into the game play as part of the Alpha Build.
+Music is fundamental to driving the narrative experience for the player, each track has a purpose for inspiring the player to engage with the game, battling enemies against rhythmically driving tracks, victory music for successfully completing a room and mellow tunes for slower sections so a player can catch their virtual breath. This music will be created by our Composer, with additions by other creative members of the team, and embedded into the game play over future milestones of the project.
  
-### Game Loop
+### Game Tracks
 
-* Main Level%
-* 2nd Level%
-* Boss Level**
+These tracks are primarily loop-able, with near-seamless transitions between game scenes. 
 
-% Layers may be added to each Game Loop in association with the Combination Mechanic     
-** May utilise a Demonic Version of the Main Level    
+* Gameplay - Primary Track for main gameplay
+* Hub World - Used when in the Hub World Scene, standing out from the combat elements of the gameplay track
+* Main Menu - Used for the Main Menu scene, provides a summary feel of the game
 
-### Passive Tracks
+With scope for more tracks if time permits:
 
-* Main Menu**
-* Shop/Passive Events
-
-**May be used for all Menu panels - including credits
+* Final Cinematic
+* Tutorial
+* Gameplay Variants
 
 ### Stings
 
@@ -31,10 +29,6 @@ Music is fundamental to driving the narrative experience for the player, each tr
 * Room Completed
 * Game Over
 * Game Start
-
-### Extras
-
-**No Extra tracks have been considered as of yet, however there is potential to expand scope**
 
 
 ***
