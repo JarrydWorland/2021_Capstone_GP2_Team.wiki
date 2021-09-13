@@ -16,8 +16,6 @@ The door will open and the player will enter a room with a single lamp enemy tha
 
 # "Hub" Scene
 
-![hub room concept image](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/new-wiki-content/assets/Hub%20Room.PNG)
-
 The main hub area contains a door that leads to the main game scene, as well as another locked door, which will automatically be unlocked after the player has collected three keys in the main game. Upon reaching this room, the game will be considered finished. Conclusion text and imagery will be displayed to emphasize this.
 
 The hub world will contain at least 3 screens which keycards can interact with. When all three keycards have been used, the door to the left will open and then the player can go through it, triggering the ending.
