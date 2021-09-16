@@ -49,7 +49,7 @@ Sound allows for a player to hear actions and reactions from player input. The a
 
 ### Enemies
 
-* Movement
+* Movement - Not required as enemies are slow or static
 * Weapon variants
 * Destroyed
 * Damaged
