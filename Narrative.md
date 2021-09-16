@@ -1,5 +1,5 @@
 # Overview
-Merlin, a private detective, has just taken back control of the city's electricity grid from the Lightbulb Gang, who've taken the key cards that he needs to restore the power. He must now infiltrate to the Lightclub to retrieve the keycards from the lamps
+Merlin, a private detective, has just taken back control of the city's electricity grid from the Lightbulb Gang, who've taken the key cards that he needs to restore the power. He must now infiltrate the Lightclub to retrieve the keycards from the lamps
 
 # Characters
 ## Merlin
