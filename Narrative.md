@@ -1,5 +1,5 @@
 # Overview
-We’re introduced to Merlin, a futuristic robot detective of Light City, where he’s just taken back control of the city’s power grid control room from the Lightblub Gang, a gang of lamps that want all the light to themselves. However, the key cards used to provide power to stores and homes have been stolen and taken back to the Lightbulb Gang’s hideout, the Lightclub. Merlin must venture into the Lightclub and retrieve the key cards, defeating gang members and using items to power up his attack and defense along the way to restore power to the citizens of Light City
+We’re introduced to Merlin, a futuristic robot detective of Light City, where he’s just taken back control of the city’s power grid control room from the Lightblub Gang, a gang of lamps that want all the light to themselves. However, the key cards used to provide power to stores and homes have been stolen and taken back to the Lightbulb Gang’s hideout, the Lightclub. Merlin must venture into the Lightclub and retrieve the key cards, defeating gang members and using items to power up his attack and defense along the way to restore power to the citizens of Light City.
 
 # Characters
 ## Merlin
