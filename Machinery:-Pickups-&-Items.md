@@ -68,7 +68,7 @@ player and help fight enemies.
 # Sample Item list
 These are the items that can be implemented into the final project. It is assumed that not all of these will make it into the final product, and that a subset from this list will be chosen for implementation.
 
-|Priority|Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|Toggle Effect|
+|Priority|Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|Weapon Slot Effect|
 |---|---|---|---|---|---|---|---|
 |High+|||Keycard|N/A|N/A|Teleports the player back to the hub scene, increments the keycard counter and discards all other items.|N/A|
 |High|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|N/A|
