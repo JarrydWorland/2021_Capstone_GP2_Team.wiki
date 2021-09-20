@@ -12,7 +12,9 @@ When the player begins the game for the first time, they will be put into the op
 
 ![tutorial room 2](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/new-wiki-content/assets/Tutorial_2.PNG)
 
-The door will open and the player will enter a room with a single lamp enemy that fires very slowly compared to other lamps and cannot kill the player (but it can still damage them until their health reaches 1). When this enemy is defeated the doors will not open as usual. Instead, a tutorial item will drop to help the player practice picking up and using items. The player will not be able to get into the hub room without using this item first.
+The door will open and the player will enter a room with a single lamp enemy that fires very slowly compared to other lamps and cannot kill the player (but it can still damage them until their health reaches 1). When this enemy is defeated the doors will open and an item will drop as usual. 
+
+Another room will be next, which shall contain a keycard item which does what a keycard does, teleporting the player to the hub world.
 
 # "Hub" Scene
 
