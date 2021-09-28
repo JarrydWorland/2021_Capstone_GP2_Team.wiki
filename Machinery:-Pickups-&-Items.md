@@ -68,8 +68,8 @@ These are the items that can be implemented into the final project. It is assume
 |Medium||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|N/A|N/A|
 |Medium|||Map |N/A|N/A|Reveals entire map.|N/A|
 |Medium|||Berserk |Increase the player's damage and rate of fire after defeating an enemy (stacks with itself a limited number of times). Decays after a an amount of time in seconds (eg. 3-5 seconds). |N/A|N/A|N/A|
-|Medium|||AOE Bullets |N/A|N/A|N/A|Adds a particle effect to the player's basic attack that now causes damage in an area of effect.|
-|Medium|||N/A|N/A|N/A|Additional Projectile |Basic attack fires an additional projectile. |
+|Medium|||AOE Bullets |Adds a particle effect to the player's basic attack that now causes damage in an area of effect.|N/A|N/A|
+|Medium|||Additional Projectile |The player's basic attack fires a second projectile.|N/A|N/A|
 |Medium|![damage over time sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/damage_over_time.png)||Damage over time (DOT)|Adds a damage over time effect to the player's starting weapon.|N/A|N/A|N/A|
 |Medium|||Lifesteal|Increases the player's health when defeating an enemy|N/A|N/A|N/A|
 |Low||![speed up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/speed_up.png)|Speed Boost|N/A|Increase the player's speed temporarily|N/A|N/A|
