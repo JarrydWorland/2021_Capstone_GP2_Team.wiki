@@ -19,20 +19,6 @@ Below are some examples of the types of items that will exist in the game,
 some items might fit into multiple of these categories however most will fit
 into one.
 
-## Weapon Upgrades
-
-These are Items that will change Merlins primary attack. The player will use
-one of these items by picking it up into an appropriate D-Pad slot, and then
-activating the weapon by pressing the associated X,Y,A,B button. Likewise the
-weapon can be disabled by pressing the associated button a second time. Only
-one weapon upgrade can be active at a time, and certain weapons might be more
-effective against certain enemies.
-
-Weapon upgrades could include rapid-fire weapons akin to machine-guns, spread
-weapons akin to shotguns, elemental weapons akin to flamethrowers or electrical
-charge. These items may or may not have limited ammunition/durability causing them
-to be used more sparingly if they are particularly effective.
-
 ## Cooldown Items
 
 These are items that are primarily based around their active use and have
@@ -68,17 +54,16 @@ player and help fight enemies.
 # Sample Item list
 These are the items that can be implemented into the final project. It is assumed that not all of these will make it into the final product, and that a subset from this list will be chosen for implementation.
 
-|Priority|Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|Weapon Slot Effect|
-|---|---|---|---|---|---|---|---|
-|High+|||Keycard|N/A|N/A|Teleports the player back to the hub scene, increments the keycard counter and discards all other items.|N/A|
-|High|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|N/A|
-|High|||Projectile Size+ |Increases the size of the player's projectiles.|N/A|N/A|N/A|
-|High|||Health Up|Increases the player's maximum health.|N/A|N/A|N/A|
-|High|||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|N/A|
-|High|||Revenge | Increases player damage proportionally with the amount of health missing |N/A|N/A|N/A|
-|High|||Beam Weapon |N/A|N/A|N/A|Convert's the player's basic weapon into a continuous beam.|
+|Priority|Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
+|---|---|---|---|---|---|---|
+|High+|||Keycard|N/A|N/A|Teleports the player back to the hub scene, increments the keycard counter and discards all other items.|
+|High|||Rate of Fire+ |Increases the player's rate of fire.|N/A|N/A|
+|High|||Projectile Size+ |Increases the size of the player's projectiles.|N/A|N/A|
+|High|||Health Up|Increases the player's maximum health.|N/A|N/A|
+|High|||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|
+|High|||Revenge | Increases player damage proportionally with the amount of health missing |N/A|N/A|
 |High|||Health Consumable|N/A|N/A|Refill's players health to maximum and is discarded upon being used.|N/A|
-|High|||Homing Weapon |N/A|N/A|N/A|Player's basic weapon now pathfinds toward the nearest enemy.|
+|High|||Homing Weapon |Player's basic weapon now pathfinds toward the nearest enemy.|N/A|N/A|
 |Medium|||Speed Increase|Increases the movement speed of the main character.|N/A|N/A|N/A|
 |Medium||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|N/A|N/A|
 |Medium|||Map |N/A|N/A|Reveals entire map.|N/A|
@@ -108,6 +93,7 @@ These are the items that can be implemented into the final project. It is assume
 |![width up](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/projectile_width_or_size_up.png)||Width Up/Projectile Size Up|Increases the width of the player's basic beam weapon.|N/A|N/A|
 |![charge sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/charge_beam.png)||Charge Beam|Increases the damage of the player's basic beam weapon the longer they fire it without stopping.|N/A|
 |![extra beam sketch](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/extra_beam.png)||Extra Beam|Adds an additional beam to the player's basic weapon.|N/A|N/A|
+|N/A|N/A|Beam Weapon|Convert's the player's basic weapon into a continuous beam.|N/A|N/A|
 
 # Rarity
 
@@ -116,3 +102,17 @@ should trade out items they are currently using for new ones, we added a
 simple rarity system. There are three simple color-based categories. Bronze,
 Silver and Gold. We think this will be easier to grasp then a more complex
 rarity color scheme (e.g. purple, orange, green, and blue in BorderLands).
+
+## Weapon Upgrades
+
+These are Items that will change Merlins primary attack. The player will use
+one of these items by picking it up into an appropriate D-Pad slot, and then
+activating the weapon by pressing the associated X,Y,A,B button. Likewise the
+weapon can be disabled by pressing the associated button a second time. Only
+one weapon upgrade can be active at a time, and certain weapons might be more
+effective against certain enemies.
+
+Weapon upgrades could include rapid-fire weapons akin to machine-guns, spread
+weapons akin to shotguns, elemental weapons akin to flamethrowers or electrical
+charge. These items may or may not have limited ammunition/durability causing them
+to be used more sparingly if they are particularly effective.
