@@ -92,6 +92,13 @@ The player has an inventory to hold any of the items explained above. This inven
 
 All items can be dropped from the player's inventory after selection using the Q or B key. The player will also be able to view the item's description again by using the Y key (this will display similar content to the text displayed before picking up an item.
 
+## Key requirements
+![requirements](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/new-wiki-content/assets/inventory_requirements.png)
+
+## Concept Art
+![](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/new-wiki-content/assets/inventory_concept.PNG)
+![](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/new-wiki-content/assets/inventory_concept_2.png)
+
 # Deprecated
 |Primitive Sketch|Icon|Item Name|Perk Effect|Cooldown Effect|Consumable Effect|
 |---|---|---|---|---|---|
