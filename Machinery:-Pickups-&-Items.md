@@ -88,9 +88,29 @@ These are the items that can be implemented into the final project. It is assume
 
 # Player Inventory
 
-The player has an inventory to hold any of the items explained above. This inventory has a finite number of slots (at this point in time, the number is 4, but this can be changed). Players pickup items using a dedicated pickup button (For example the A button on controller or the E key on keyboard could be used.) The item is then placed in the lowest available slot based on it's index (eg. if the first slot if full, place it in the second slot, if the second slot is full place it in the first slot). Most items the player picks up will be passive upgrades. Some items will require input from the player to use (consumable and cooldown). To use an item, a player will first have to switch to that item (the scroll wheel on the mouse or the LB and RB buttons could be used) to select it. The player will then be able to use the item by pressing a dedicated "use item" button (this could be right click on the mouse or an unused trigger, or the x button.) It is important to note, if an item requires aiming with the right stick, it will be difficult to have a face button mapped for item use.
+Below are the current controller and keyboard & mouse bindings.
 
-All items can be dropped from the player's inventory after selection using the Q or B key. The player will also be able to view the item's description again by using the Y key (this will display similar content to the text displayed before picking up an item.
+Controller:
+- Pickup Item: X or D-Pad Up
+- Drop Item: B or D-Pad Down
+- Use Item: A or LT
+- Select Item Left: LB or D-Pad Left
+- Select Item Right: RB or D-Pad Right
+- View Item Information: Y or Select
+- Move: LS
+- Look: RS
+- Shoot: RT
+
+Keyboard & Mouse:
+- Pickup Item: F
+- Drop Item: G
+- Use Item: Spacebar or Mouse Right Click
+- Select Item Left: Q or Mouse Scroll Up
+- Select Item Right: E or Mouse Scroll Down
+- View Item Information: Tab
+- Move: WASD
+- Look: Mouse
+- Shoot: Mouse Left Click
 
 ## Key requirements
 ![requirements](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/new-wiki-content/assets/inventory_requirements.png)
