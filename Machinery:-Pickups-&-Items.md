@@ -62,7 +62,7 @@ These are the items that can be implemented into the final project. It is assume
 |High|||Health Up|Increases the player's maximum health.|N/A|N/A|
 |High|||Armour |Reduces incoming damage by a small, fixed amount. |N/A|N/A|
 |High|||Revenge | Increases player damage proportionally with the amount of health missing |N/A|N/A|
-|High|||Health Consumable|N/A|N/A|Refill's players health to maximum and is discarded upon being used.|N/A|
+|High|||Health Consumable|N/A|N/A|Refill's players health by two points|N/A|
 |High|||Homing Weapon |Player's basic weapon now pathfinds toward the nearest enemy.|N/A|N/A|
 |Medium|||Speed Increase|Increases the movement speed of the main character.|N/A|N/A|N/A|
 |Medium||![damage boost icon](https://github.com/JarrydWorland/2021_Capstone_GP2_Team/blob/main/assets/power_up.png)|Damage Boost|Increase the player's damage output permanently|N/A|N/A|N/A|
