@@ -14,8 +14,10 @@
 
 </div>
 
-**Launched:** 2nd May, 2021   
-**Last Modified:** 9th September, 2021
+**Game Launched:** 8th November, 2021
+
+**Wiki Launched:** 2nd May, 2021   
+**Wiki Last Modified:** 9th September, 2021
 
 **This online wiki is intended as a living document, and may be modified depending on the current scope of the project and the expected requirements for each team member and each build's release.**
 
